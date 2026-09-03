@@ -57,6 +57,7 @@
   table.cal td.date { font-family:"IBM Plex Mono",monospace; color:var(--argila-texto); white-space:nowrap; }
   table.cal td.fmt { font-family:"IBM Plex Mono",monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.03em; }
   table.cal td.pronta { color:var(--argila-texto); font-weight:600; }
+  table.cal td.pilar { font-family:"IBM Plex Mono",monospace; font-size:.68rem; text-transform:uppercase; letter-spacing:.04em; color:var(--argila-texto); white-space:nowrap; }
 
   .day-card { border:1px solid var(--rule); border-radius:4px; margin-bottom:1.4rem; overflow:hidden; background:var(--papel); }
   .day-head { padding:1.1rem 1.35rem .9rem; background:var(--areia); display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.6rem; }
@@ -64,6 +65,7 @@
   .badge { font-family:"IBM Plex Mono",monospace; font-size:.6rem; letter-spacing:.05em; text-transform:uppercase; padding:.2em .55em; border-radius:2px; background:var(--rule-strong); color:var(--fumo); }
   .badge.pronta { background:var(--argila-texto); color:var(--papel); }
   .badge.fmt { background:var(--tinta); color:var(--papel); }
+  .badge.pilar { background:transparent; border:1px solid var(--argila-texto); color:var(--argila-texto); padding:.15em .5em; }
   .day-head h3 { font-size:1.1rem; line-height:1.25; width:100%; margin-top:.25rem; }
   .day-body { padding:1.15rem 1.35rem 1.35rem; }
   .blk { margin-bottom:1.1rem; } .blk:last-child { margin-bottom:0; }
@@ -94,46 +96,95 @@
 
   <header class="masthead">
     <p class="eyebrow">Soane Figliuolo · Conteúdo orgânico do lançamento</p>
-    <h1>30 dias de conteúdo e o roteiro da VSL do workshop de precificação</h1>
+    <h1>30 dias de conteúdo e o roteiro da VSL do Mapa do Honorário</h1>
     <p class="dek">Substitui o documento anterior (8 peças). Mesma metodologia dos "30 assuntos" — cruzar o
     que o público realmente pesquisa com o que a Soane tem de autoridade real — agora aplicada com ponte
     explícita pro workshop de 24/10 em vez de autoridade solta. As 8 peças já roteirizadas (Beatriz/Camila,
-    21/08) entram como estão, realocadas pra abrir a série. As 22 novas seguem a mesma régua de voz e as
+    21/08) entram realocadas pra abrir a série, revisadas nas rodadas de 29/08 como todas as outras. As 22 novas seguem a mesma régua de voz e as
     mesmas regras de vocabulário proibido da curadoria conceitual.</p>
     <div class="meta">
       <span class="meta-badge">30 peças · 25/09 → 24/10</span>
       <span class="meta-badge">+ VSL de 5 min · 1080×1920</span>
       <span class="meta-badge">8 prontas + 22 novas</span>
-      <span class="meta-badge">15 reels (5 em formato de reação) · 9 carrossel · 6 post estático</span>
+      <span class="meta-badge">16 reels (5 em formato de reação) · 8 carrossel · 6 post estático</span>
+      <span class="meta-badge">Pilares: 13 valor · 4 opinião · 6 impacto · 7 produto</span>
       <span class="meta-badge">Palavra-chave ManyChat: MAPA</span>
       <span class="meta-badge">Arquitetura: Mariana · Formato: Camila · Copy: Beatriz</span>
     </div>
+    <p class="intent-note"><strong>Nome do workshop, 01/09/2026.</strong> O workshop passou a se chamar
+    <strong>Mapa do Honorário</strong>. A pergunta "Você está cobrando ou pagando pra trabalhar?" continua
+    viva como headline da landing e como gancho de copy, mas não é mais o nome: onde as peças citavam o
+    workshop, agora citam o nome próprio. O método continua sendo o <strong>Mapa TEJ de Precificação</strong>,
+    que é dela e vem da mentoria — os dois nomes nunca aparecem lado a lado na mesma frase.</p>
+
     <p class="intent-note"><strong>Sobre a janela de datas.</strong> 25/09 a 24/10 foi escolhida pra terminar
-    no dia do evento e cobrir quase todo o funil pago (pré-lançamento → 4 lotes), sem competir com as semanas
+    no dia do evento e cobrir o funil pago inteiro (os 3 lotes), sem competir com as semanas
     de produção (21/08–22/09), que seguem no ritmo semanal já existente em <code>campanha/estrategia-campanha.html</code>.
-    A escada de preço usada aqui (5 lotes, R$27→R$67) é a oficial hoje — se a redução pra 3 lotes recomendada
-    pelo conselho for confirmada, só a coluna de fase recalcula, a arquitetura de assunto e formato não muda.
-    Ver detalhes completos na aba Pendências.</p>
+    A escada de preço é a de <strong>3 lotes: R$47 (23/09–05/10) → R$57 (06/10–16/10) → R$67 (17/10–24/10)</strong>,
+    confirmada pelo Daniel em 01/09/2026 e já refletida na landing publicada e na VSL v3. A recalculagem de 01/09
+    mexeu só na coluna de fase e no agrupamento das abas: assunto, formato, pilar e etapa da jornada de cada uma
+    das 30 peças continuam iguais. Ver detalhes na aba Pendências.</p>
     <p class="intent-note"><strong>Revisão 27/08 — dor primeiro, e 5 peças em formato de reação.</strong> O
     método original do sprint orgânico (<code>estudos/plano-crescimento-organico-30-dias/</code>) previa dois
     formatos de descoberta: talking head e <strong>tela dividida</strong> (referência: Fernando Miranda) —
     nenhum dos 30 dias usava o segundo. Correção após o Daniel esclarecer o formato: é reação/picture-in-picture
     — tela sempre empilhada (topo/base, nunca lado a lado, o vídeo é vertical), bloco de cima com conteúdo real
-    de fora (print de DM/comentário real ou post público, sempre anonimizado e autorizado), bloco de baixo com
+    de fora (na versão de 27/08, print real anonimizado e autorizado; substituído em 29/08 por caixinha de perguntas criada pela equipe ou notícia real — ver revisão abaixo), bloco de baixo com
     a Soane reagindo. Não é duas tomadas dela mesma. Dias 09, 10, 13, 16 e 18 usam esse formato — o Dia 12,
     testado antes como dualidade, voltou a ser talking head porque o contraste ali é interno à própria história
     dela, sem terceiro real pra reagir. Além disso, todas as 22 peças novas foram revisadas pra abrir
     contextualizando a dor/situação de quem assiste antes de entrar no conteúdo técnico.</p>
+    <p class="intent-note"><strong>Revisão 29/08 — segunda rodada: cena desenvolvida e conta terminada.</strong> A
+    abertura de uma frase da rodada anterior não passou na revisão do Daniel ("os conteúdos ainda estão rasos").
+    Agora as 30 peças, incluindo as 8 prontas de 21/08, abrem com uma cena reconhecível de 2 a 4 frases antes do
+    conteúdo técnico: nos reels, 5 a 10 segundos de cena falada; nos carrosséis, o gancho virou 2 slides. Segunda
+    regra da rodada: cálculo iniciado é cálculo terminado dentro da própria peça, sempre com números ilustrativos,
+    nunca reais do escritório. Dias 04, 06, 07, 11, 14, 20 e 28 ganharam as contas completas; o Dia 06, que parava
+    no meio do Mapa TEJ de propósito, agora percorre as seis etapas até o preço final e o piso de negociação. E o
+    CTA nunca condiciona conteúdo ao evento: o workshop é onde a mesma conta é refeita com os números de quem
+    participa. As durações dos reels subiram (até 90s) pra caber cena e conta completa; Dias 29 e 30 seguem curtos
+    por serem logística de véspera e de dia de evento.</p>
+    <p class="intent-note"><strong>Revisão 29/08 — terceira rodada: gancho de impacto e história em conversa.</strong> Duas
+    regras novas do Daniel, aplicadas nas 30 peças. Primeira: toda peça abre com uma frase de impacto antes da cena.
+    No reel, é a primeira frase falada; no carrossel, o slide 1 virou só o gancho (contagens de slide e durações
+    atualizadas); no post estático, é a primeira linha da legenda. Os ganchos alternam molde (número, confissão,
+    contradição, citação, consequência) pra não saírem todos da mesma fôrma. Segunda: história deixou de ser situação
+    genérica em terceira pessoa e passou a ser contada como vivida pela Soane ou por alguém próximo (mentorada,
+    advogada que ela acompanha), em tom de conversa. Toda história nova ou reatribuída dessa rodada está listada na
+    pendência 13 pra confirmação dela antes de gravar. Dias 29 e 30 seguem curtos e logísticos, com gancho leve.</p>
+    <p class="intent-note"><strong>Revisão 29/08 — material das peças de reação sem print real.</strong> Decisão do Daniel:
+    as 5 peças de reação (Dias 09, 10, 13, 16, 18) não dependem mais de print/DM/comentário real com autorização — isso
+    travava a produção. O topo agora é: <strong>caixinha de perguntas criada pela equipe</strong> (Dias 09, 10, 13 e 18 —
+    arte no template visual dela, pergunta escrita por nós a partir das dúvidas documentadas na curadoria) ou
+    <strong>notícia real</strong> (Dia 16 — dado oficial da OAB: 1 advogado a cada 164 habitantes, fonte visível no print).
+    A caixinha não atribui fala a pessoa identificável, então não conflita com o veto a persona fabricada; as perguntas seguem espelhando dúvidas reais documentadas, nunca espantalho.</p>
+    <p class="intent-note"><strong>Revisão 29/08 — quarta rodada: método Temas e Roteiros aplicado.</strong> Cinco
+    passadas em cima do estudo em <code>estudos/temas-e-roteiros-barbara-torres/</code>, o primeiro método externo
+    aplicado ao calendário inteiro. <strong>Um:</strong> cada peça ganhou etiqueta de pilar pela mesa de três pernas
+    (Valor educa, Opinião posiciona, Impacto viraliza), mais a editoria de Produto/Oferta pras peças de venda. A
+    etiqueta aparece na coluna nova da tabela e num badge no cabeçalho de cada card. <strong>Dois:</strong> a
+    etiquetagem expôs um buraco. As quatro peças de Impacto eram os Dias 01, 08, 12 e 13, todas antes do Dia 14; do
+    Dia 14 ao 30 o calendário virava só Valor e Oferta, justamente na reta em que a campanha mais precisa de alcance
+    novo pra encher o workshop. Correção: os Dias 22 e 24 saíram de Opinião e viraram Impacto. O assunto e o CTA são
+    os mesmos, o que mudou foi a energia. O Dia 22 deixou de abrir pela tese e passa a abrir pela cena de ser chamada
+    só depois do estrago, com a tese emergindo da história; o Dia 24 abre com a contradição que dói (escritório que
+    cresce todo ano e para inteiro se uma pessoa some por uma semana) e só depois entra na lista técnica, que
+    continua completa. Balanço final: 13 Valor, 4 Opinião, 6 Impacto, 7 Produto. <strong>Três:</strong> as 30 peças
+    passaram pelos 3 Filtros Finais da Aula 17 (o começo prende? o meio é claro? o fim gera emoção ou reflexão?).
+    Onde o fechamento emendava direto no CTA sem sintetizar, entrou uma frase de eco antes da chamada.
+    <strong>Quatro:</strong> nos 16 reels, conferido se o passo 4 da estrutura de 5 (Conexão/Profissão) está
+    explícito. Oito peças pulavam do conteúdo pro CTA sem fechar a ponte com a rotina de quem assiste e ganharam essa
+    ponte. <strong>Cinco:</strong> Teste do Corte 30% aplicado só sobre redundância real: frase que repete a
+    anterior, muleta, explicação dita duas vezes. Nenhuma cena de abertura foi encurtada, nenhum cálculo foi
+    resumido e nenhum gancho saiu. Onde o corte brigava com a régua das três rodadas anteriores, a régua venceu.</p>
   </header>
 
   <div class="tab-bar" id="tabBar">
     <div class="nav-tab active" data-tab="calendario">Calendário</div>
     <div class="nav-tab" data-tab="vsl">VSL · 5 min</div>
-    <div class="nav-tab" data-tab="f1">Pré-lançamento · R$27</div>
-    <div class="nav-tab" data-tab="f2">Lote 1 · R$37</div>
-    <div class="nav-tab" data-tab="f3">Lote 2 · R$47</div>
-    <div class="nav-tab" data-tab="f4">Lote 3 · R$57</div>
-    <div class="nav-tab" data-tab="f5">Lote 4 · R$67 + evento</div>
+    <div class="nav-tab" data-tab="f1">Lote 1 · R$47</div>
+    <div class="nav-tab" data-tab="f2">Lote 2 · R$57</div>
+    <div class="nav-tab" data-tab="f3">Lote 3 · R$67 + evento</div>
     <div class="nav-tab" data-tab="pend">Pendências</div>
   </div>
 
@@ -144,38 +195,38 @@
     <p class="sec-sub">Uma peça de feed por dia. Stories seguem à parte, no ritmo que já está no cronograma
     real (aviso de virada de lote, quebra de objeção, contagem regressiva).</p>
     <div class="table-wrap"><table class="cal">
-      <thead><tr><th>#</th><th>Data</th><th>Fase</th><th>Peça</th><th>Assunto</th><th>Formato</th></tr></thead>
+      <thead><tr><th>#</th><th>Data</th><th>Fase</th><th>Peça</th><th>Assunto</th><th>Formato</th><th>Pilar</th></tr></thead>
       <tbody>
-        <tr><td>01</td><td class="date">Sex 25/09</td><td>Pré-lançamento R$27</td><td class="pronta">Pronta · 8 A planilha</td><td>Prop fixo da série</td><td class="fmt">Reels</td></tr>
-        <tr><td>02</td><td class="date">Sáb 26/09</td><td>Pré-lançamento R$27</td><td class="pronta">Pronta · 7 Contraintuitivo</td><td>Não copie o preço do concorrente</td><td class="fmt">Reels</td></tr>
-        <tr><td>03</td><td class="date">Dom 27/09</td><td>Pré-lançamento R$27</td><td class="pronta">Pronta · 2 Café</td><td>Trabalho x estrutura</td><td class="fmt">Reels</td></tr>
-        <tr><td>04</td><td class="date">Seg 28/09</td><td>Pré-lançamento R$27</td><td class="pronta">Pronta · 3 Uber</td><td>Valor da hora por analogia</td><td class="fmt">Reels</td></tr>
-        <tr><td>05</td><td class="date">Ter 29/09</td><td>Pré-lançamento R$27</td><td>Nova</td><td>Preço pelo valor, não pelo trabalho</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>06</td><td class="date">Qua 30/09</td><td>Lote 1 R$37</td><td class="pronta">Pronta · 1 Bastidor</td><td>Mapa TEJ ao vivo</td><td class="fmt">Reels</td></tr>
-        <tr><td>07</td><td class="date">Qui 01/10</td><td>Lote 1 R$37</td><td>Nova</td><td>Quanto custa a sua hora</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>08</td><td class="date">Sex 02/10</td><td>Lote 1 R$37</td><td class="pronta">Pronta · 4 Antes/depois</td><td>Cobrava pelo trabalho, cobro pela estrutura</td><td class="fmt">Reels</td></tr>
-        <tr><td>09</td><td class="date">Sáb 03/10</td><td>Lote 1 R$37</td><td>Nova</td><td>Margem não multiplica, divide</td><td class="fmt">Reels · reação (print)</td></tr>
-        <tr><td>10</td><td class="date">Dom 04/10</td><td>Lote 1 R$37</td><td>Nova</td><td>Pró-labore não é lucro</td><td class="fmt">Reels · reação (print)</td></tr>
-        <tr><td>11</td><td class="date">Seg 05/10</td><td>Lote 1 R$37</td><td>Nova</td><td>Piso e teto de negociação</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>12</td><td class="date">Ter 06/10</td><td>Lote 1 R$37</td><td>Nova</td><td>O serviço rápido que dá prejuízo</td><td class="fmt">Reels</td></tr>
-        <tr><td>13</td><td class="date">Qua 07/10</td><td>Lote 2 R$47</td><td>Nova</td><td>Faturando mais, sobrando menos</td><td class="fmt">Reels · reação (print)</td></tr>
-        <tr><td>14</td><td class="date">Qui 08/10</td><td>Lote 2 R$47</td><td class="pronta">Pronta · 6 Mentoria</td><td>Caso real de desconto</td><td class="fmt">Reels</td></tr>
-        <tr><td>15</td><td class="date">Sex 09/10</td><td>Lote 2 R$47</td><td>Nova</td><td>Como responder "achei caro"</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>16</td><td class="date">Sáb 10/10</td><td>Lote 2 R$47</td><td>Nova</td><td>Por que você é comparado por preço</td><td class="fmt">Reels · reação (print)</td></tr>
-        <tr><td>17</td><td class="date">Dom 11/10</td><td>Lote 2 R$47</td><td>Nova</td><td>Cobrar barato pra captar cliente</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>18</td><td class="date">Seg 12/10</td><td>Lote 2 R$47</td><td>Nova</td><td>Vender não fere a ética</td><td class="fmt">Reels · reação (print)</td></tr>
-        <tr><td>19</td><td class="date">Ter 13/10</td><td>Lote 2 R$47</td><td class="pronta">Pronta · 5 Marca de luxo</td><td>Marca de luxo não faz liquidação</td><td class="fmt">Reels</td></tr>
-        <tr><td>20</td><td class="date">Qua 14/10</td><td>Lote 3 R$57</td><td>Nova</td><td>O desconto que não era desconto</td><td class="fmt">Reels</td></tr>
-        <tr><td>21</td><td class="date">Qui 15/10</td><td>Lote 3 R$57</td><td>Nova</td><td>Depoimento — Lote 1/2</td><td class="fmt">Post estático</td></tr>
-        <tr><td>22</td><td class="date">Sex 16/10</td><td>Lote 3 R$57</td><td>Nova</td><td>Conselheiro x prestador pontual</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>23</td><td class="date">Sáb 17/10</td><td>Lote 3 R$57</td><td>Nova</td><td>Convite live tira-dúvida</td><td class="fmt">Post estático</td></tr>
-        <tr><td>24</td><td class="date">Dom 18/10</td><td>Lote 3 R$57</td><td>Nova</td><td>O escritório é uma empresa</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>25</td><td class="date">Seg 19/10</td><td>Lote 3 R$57</td><td>Nova</td><td>Contagem regressiva + inscritos</td><td class="fmt">Post estático</td></tr>
-        <tr><td>26</td><td class="date">Ter 20/10</td><td>Lote 3 R$57</td><td>Nova</td><td>Depoimento — Lote 2/3</td><td class="fmt">Post estático</td></tr>
-        <tr><td>27</td><td class="date">Qua 21/10</td><td>Lote 4 R$67 + evento</td><td>Nova</td><td>Últimas vagas, preço cheio</td><td class="fmt">Post estático</td></tr>
-        <tr><td>28</td><td class="date">Qui 22/10</td><td>Lote 4 R$67 + evento</td><td>Nova</td><td>Recap. as 4 perguntas do Mapa TEJ</td><td class="fmt">Carrossel</td></tr>
-        <tr><td>29</td><td class="date">Sex 23/10</td><td>Lote 4 R$67 + evento</td><td>Nova</td><td>Amanhã é o dia</td><td class="fmt">Reels</td></tr>
-        <tr><td>30</td><td class="date">Sáb 24/10</td><td>Dia do evento</td><td>Nova</td><td>É hoje</td><td class="fmt">Post estático</td></tr>
+        <tr><td>01</td><td class="date">Sex 25/09</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 8 A planilha</td><td>Prop fixo da série</td><td class="fmt">Reels</td><td class="pilar">Impacto</td></tr>
+        <tr><td>02</td><td class="date">Sáb 26/09</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 7 Contraintuitivo</td><td>Não copie o preço do concorrente</td><td class="fmt">Reels</td><td class="pilar">Opinião</td></tr>
+        <tr><td>03</td><td class="date">Dom 27/09</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 2 Café</td><td>Trabalho x estrutura</td><td class="fmt">Reels</td><td class="pilar">Valor</td></tr>
+        <tr><td>04</td><td class="date">Seg 28/09</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 3 Uber</td><td>Valor da hora por analogia</td><td class="fmt">Reels</td><td class="pilar">Valor</td></tr>
+        <tr><td>05</td><td class="date">Ter 29/09</td><td>Lote 1 R$47</td><td>Nova</td><td>Preço pelo valor, não pelo trabalho</td><td class="fmt">Carrossel</td><td class="pilar">Valor</td></tr>
+        <tr><td>06</td><td class="date">Qua 30/09</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 1 Bastidor</td><td>Mapa TEJ ao vivo</td><td class="fmt">Reels</td><td class="pilar">Valor</td></tr>
+        <tr><td>07</td><td class="date">Qui 01/10</td><td>Lote 1 R$47</td><td>Nova</td><td>Quanto custa a sua hora</td><td class="fmt">Carrossel</td><td class="pilar">Valor</td></tr>
+        <tr><td>08</td><td class="date">Sex 02/10</td><td>Lote 1 R$47</td><td class="pronta">Pronta · 4 Antes/depois</td><td>Cobrava pelo trabalho, cobro pela estrutura</td><td class="fmt">Reels</td><td class="pilar">Impacto</td></tr>
+        <tr><td>09</td><td class="date">Sáb 03/10</td><td>Lote 1 R$47</td><td>Nova</td><td>Margem não multiplica, divide</td><td class="fmt">Reels · reação (caixinha)</td><td class="pilar">Valor</td></tr>
+        <tr><td>10</td><td class="date">Dom 04/10</td><td>Lote 1 R$47</td><td>Nova</td><td>Pró-labore não é lucro</td><td class="fmt">Reels · reação (caixinha)</td><td class="pilar">Valor</td></tr>
+        <tr><td>11</td><td class="date">Seg 05/10</td><td>Lote 1 R$47</td><td>Nova</td><td>Piso e teto de negociação</td><td class="fmt">Carrossel</td><td class="pilar">Valor</td></tr>
+        <tr><td>12</td><td class="date">Ter 06/10</td><td>Lote 2 R$57</td><td>Nova</td><td>O serviço rápido que dá prejuízo</td><td class="fmt">Reels</td><td class="pilar">Impacto</td></tr>
+        <tr><td>13</td><td class="date">Qua 07/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Faturando mais, sobrando menos</td><td class="fmt">Reels · reação (caixinha)</td><td class="pilar">Impacto</td></tr>
+        <tr><td>14</td><td class="date">Qui 08/10</td><td>Lote 2 R$57</td><td class="pronta">Pronta · 6 Mentoria</td><td>Caso real de desconto</td><td class="fmt">Reels</td><td class="pilar">Valor</td></tr>
+        <tr><td>15</td><td class="date">Sex 09/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Como responder "achei caro"</td><td class="fmt">Carrossel</td><td class="pilar">Valor</td></tr>
+        <tr><td>16</td><td class="date">Sáb 10/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Por que você é comparado por preço</td><td class="fmt">Reels · reação (notícia)</td><td class="pilar">Valor</td></tr>
+        <tr><td>17</td><td class="date">Dom 11/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Cobrar barato pra captar cliente</td><td class="fmt">Carrossel</td><td class="pilar">Opinião</td></tr>
+        <tr><td>18</td><td class="date">Seg 12/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Vender não fere a ética</td><td class="fmt">Reels · reação (caixinha)</td><td class="pilar">Opinião</td></tr>
+        <tr><td>19</td><td class="date">Ter 13/10</td><td>Lote 2 R$57</td><td class="pronta">Pronta · 5 Marca de luxo</td><td>Marca de luxo não faz liquidação</td><td class="fmt">Reels</td><td class="pilar">Opinião</td></tr>
+        <tr><td>20</td><td class="date">Qua 14/10</td><td>Lote 2 R$57</td><td>Nova</td><td>O desconto que não era desconto</td><td class="fmt">Reels</td><td class="pilar">Valor</td></tr>
+        <tr><td>21</td><td class="date">Qui 15/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Depoimento — Lote 1</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
+        <tr><td>22</td><td class="date">Sex 16/10</td><td>Lote 2 R$57</td><td>Nova</td><td>Conselheiro x prestador pontual</td><td class="fmt">Carrossel</td><td class="pilar">Impacto</td></tr>
+        <tr><td>23</td><td class="date">Sáb 17/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Convite live tira-dúvida</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
+        <tr><td>24</td><td class="date">Dom 18/10</td><td>Lote 3 R$67</td><td>Nova</td><td>O escritório é uma empresa</td><td class="fmt">Carrossel</td><td class="pilar">Impacto</td></tr>
+        <tr><td>25</td><td class="date">Seg 19/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Contagem regressiva + inscritos</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
+        <tr><td>26</td><td class="date">Ter 20/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Depoimento — Lote 2</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
+        <tr><td>27</td><td class="date">Qua 21/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Últimas vagas, preço cheio</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
+        <tr><td>28</td><td class="date">Qui 22/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Recap. as 4 perguntas do Mapa TEJ</td><td class="fmt">Carrossel</td><td class="pilar">Valor</td></tr>
+        <tr><td>29</td><td class="date">Sex 23/10</td><td>Lote 3 R$67</td><td>Nova</td><td>Amanhã é o dia</td><td class="fmt">Reels</td><td class="pilar">Produto</td></tr>
+        <tr><td>30</td><td class="date">Sáb 24/10</td><td>Dia do evento</td><td>Nova</td><td>É hoje</td><td class="fmt">Post estático</td><td class="pilar">Produto</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -184,7 +235,7 @@
   <!-- VSL -->
   <div class="section-content" id="tab-vsl">
     <p class="eyebrow">Vídeo de vendas</p>
-    <h2 class="sec-title">VSL — "Você está cobrando ou pagando pra trabalhar?"</h2>
+    <h2 class="sec-title">VSL — Mapa do Honorário</h2>
     <p class="sec-sub">Texto aprovado pela cliente, recebido em 28/08 pelo documento
     <em>Soane Figliuolo | Workshop TEJ — Copy VSL</em>. Reproduzido aqui na íntegra, sem corte nem
     reescrita: é o que vai ser lido na gravação. A divisão em blocos abaixo é só de leitura, pra
@@ -216,7 +267,7 @@
         </div></div>
 
         <div class="blk"><div class="bl">O mecanismo</div><div class="script-box">
-          <p>Hoje, eu uso uma sequência de seis passos pra chegar no preço certo de qualquer serviço do meu escritório: custo, hora, esforço, margem, preço e limite de negociação. Não é fórmula mágica. É conta, a mesma conta que eu rodo na minha própria gestão. E é justamente essa conta, aplicada com os números reais do seu escritório, que a gente vai fazer juntos no workshop "Você está cobrando ou pagando pra trabalhar?".</p>
+          <p>Hoje, eu uso uma sequência de seis passos pra chegar no preço certo de qualquer serviço do meu escritório: custo, hora, esforço, margem, preço e limite de negociação. Não é fórmula mágica. É conta, a mesma conta que eu rodo na minha própria gestão. E é justamente essa conta, aplicada com os números reais do seu escritório, que a gente vai fazer juntos no workshop Mapa do Honorário.</p>
         </div></div>
 
         <div class="blk"><div class="bl">Quebra de objeções</div><div class="script-box">
@@ -228,7 +279,7 @@
 
         <div class="blk"><div class="bl">O convite</div><div class="script-box">
           <p>O workshop é sábado, vinte e quatro de outubro, a partir das nove horas. Oito horas de duração, cem por cento online e ao vivo. Não é uma aula gravada pra você assistir depois, é ao vivo, comigo, com espaço pra tirar dúvida na hora. Você sai de lá com pelo menos um serviço do seu escritório recalculado, do zero, com os seus próprios números. Informações que você conhece, de fato.</p>
-          <p>O valor começa em vinte e sete reais e sobe, lote a lote, até sessenta e sete reais no dia do evento. O preço sobe porque a data se aproxima, não porque eu quero te apressar: quanto antes você entra, menos você paga pelo mesmo conteúdo.</p>
+          <p>A inscrição é a partir de quarenta e sete reais. E como é ao vivo e eu quero conseguir olhar pra cada um e tirar dúvida de verdade, as vagas são limitadas. Quando fechar, fechou.</p>
           <p>E se, no final, você sentir que não fez sentido pra você, tem quinze dias de garantia. Incondicional. Sem precisar provar que aplicou nada.</p>
         </div></div>
 
@@ -236,30 +287,36 @@
           <p>Detalhes importam. E o detalhe que mais pesa no seu escritório, quase sempre, é o preço. Trabalho bem feito, cobrado direito. É isso que eu quero te ensinar, ao vivo, no dia vinte e quatro de outubro. Te espero lá.</p>
         </div></div>
 
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>O preço citado na fala não bate com a landing nova.</strong> O roteiro diz "começa em vinte e sete reais e sobe, lote a lote, até sessenta e sete" — a escada de 5 lotes, que é a oficial deste documento. A landing publicada em 28/08 já usa a escada de 3 lotes recomendada pelo conselho (R$&nbsp;47 → R$&nbsp;57 → R$&nbsp;67). Antes de gravar, decidir qual das duas vale: gravar com "vinte e sete" e depois mudar a escada obriga a regravar esse trecho.</div></div>
+        <div class="blk"><div class="bl">Versão que vai ser gravada</div><div class="pending-box"><strong>Este roteiro é a v2 e fica aqui como registro.</strong> O que grava é a <strong>v3</strong> (<code>copy/vsl-v3-workshop-precificacao.md</code>, 31/08): mesma promessa e mesmo mecanismo, com abertura pelo erro silencioso, psicologia reversa na autoridade, exclusividade da conta de seis passos e a aposta dos dois futuros no fechamento. O bloco de preço acima já foi alinhado à decisão de 01/09 — escada de 3 lotes (R$&nbsp;47 → R$&nbsp;57 → R$&nbsp;67) e vagas limitadas, sem citar a escada inteira na fala.</div></div>
 
       </div>
     </div>
   </div>
 
-  <!-- FASE 1: PRE-LANCAMENTO -->
+  <!-- LOTE 1 -->
   <div class="section-content" id="tab-f1">
-    <p class="eyebrow">23/09 – 29/09</p>
-    <h2 class="sec-title">Pré-lançamento · R$27</h2>
-    <p class="sec-sub">Objetivo da fase: validar CPA real, semear prova social, formar o grupo que sustenta o show-up de 24/10. Dias 1–4 são as 4 peças prontas realocadas pra abrir a série; dia 5 amarra a semana antes da virada de lote.</p>
+    <p class="eyebrow">23/09 – 05/10</p>
+    <h2 class="sec-title">Lote 1 · R$47</h2>
+    <p class="sec-sub">Objetivo da fase: abertura oficial da campanha e primeiro lote no ar. As 4 peças prontas realocadas abrem a série (Dias 1–4); daí até 05/10 o conteúdo constrói competência e alimenta a lista do MAPA antes da primeira virada de preço.</p>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 01 · Sex 25/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>A planilha (prop fixo da série)</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 01 · Sex 25/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">impacto</span></div><h3>A planilha (prop fixo da série)</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Mesmo objeto físico reaparecendo em vídeos diferentes cria fio visual reconhecível entre as 30 peças, com produção barata. A planilha do Mapa TEJ é o prop fixo — regra pra série inteira: mesma capa, mesma cor, mesmo enquadramento de abertura (detalhe do objeto → corte pro rosto).</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, plano-sequência curto, close no objeto antes de subir pro rosto. 15 a 25 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, plano-sequência curto, close no objeto antes de subir pro rosto. 45 a 55 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Essa planilha vai aparecer em vários vídeos meus daqui pra frente. É o Mapa TEJ de Precificação, a mesma conta que eu uso, em qualquer lugar que eu esteja.</p>
+          <p>O campo que mais me custou dinheiro na advocacia sempre foi o menor da proposta.</p>
+          <p>Sabe aquele momento em que o serviço já está descrito, o prazo já está definido, e só falta preencher o valor? Eu passei anos parada nesse campo, escolhendo um número por intuição e torcendo pra ele estar certo.</p>
+          <p>Foi isso que essa planilha resolveu. Ela vai aparecer em vários vídeos meus daqui pra frente: é o Mapa TEJ de Precificação, a mesma conta que eu uso, em qualquer lugar que eu esteja.</p>
+          <p>Se você também preenche esse campo no sentimento, o problema não é o seu preço. É não ter uma conta pra sustentar ele quando o cliente pergunta de onde veio o número.</p>
+          <p>O menor campo da proposta é o único que decide se o mês fecha.</p>
           <p>Quer o Mapa antes dos próximos vídeos? Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>A partir de hoje, essa planilha vai aparecer em vários vídeos meus. É o Mapa TEJ de Precificação, a mesma conta que uso pra decidir o preço de qualquer serviço do escritório.</p>
-          <p>Toda vez que ela aparecer por aqui, é porque o vídeo é sobre precificação de verdade.</p>
+          <p>O campo que mais me custou dinheiro na advocacia sempre foi o menor da proposta.</p>
+          <p>Serviço descrito, prazo definido, e o valor em branco, esperando um número que ninguém calculou. Eu passei anos preenchendo esse campo por intuição, torcendo pra ter acertado.</p>
+          <p>Foi isso que essa planilha resolveu. A partir de hoje ela vai aparecer em vários vídeos meus: é o Mapa TEJ de Precificação, a mesma conta que uso pra decidir o preço de qualquer serviço do escritório.</p>
+          <p>Toda vez que ela aparecer por aqui, é porque o vídeo é sobre precificação de verdade. E o menor campo da proposta é o único que decide se o mês fecha.</p>
           <p>Quer o Mapa antes dos próximos vídeos da série? Manda MAPA no direct que eu te mando o link do workshop, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — quem comenta ou manda mensagem está pedindo exatamente o que acabou de ver.</div></div>
@@ -267,469 +324,538 @@
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 02 · Sáb 26/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Abertura contraintuitiva</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 02 · Sáb 26/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">opinião</span></div><h3>Abertura contraintuitiva</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">A frase de abertura já é o conteúdo inteiro — loop de curiosidade sem desenvolver demais, contrariando a lógica mais comum de precificação jurídica.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Câmera já gravando antes da primeira palavra, corte seco direto na frase de abertura, sem "oi gente". 20 a 35 segundos — a mais curta da leva.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">O gancho é um pedido real de socorro de preço, citado na abertura; o loop de curiosidade se resolve contrariando a lógica mais comum de precificação jurídica.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Câmera já gravando antes da primeira palavra, corte seco direto na citação de abertura, sem "oi gente". 40 a 55 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
+          <p>"Me diz quanto vocês estão cobrando, que eu preciso mandar uma proposta ainda hoje."</p>
+          <p>Essa mensagem chegou de uma advogada que eu acompanho. Proposta pra fechar no mesmo dia, sem saber quanto cobrar, e o caminho que ela encontrou foi o mais comum: perguntar no grupo de colegas, olhar a tabela de quem atua na mesma área e montar o número a partir do que os outros cobram.</p>
           <p>Nunca calcule seu preço olhando pro concorrente. Isso te diz o preço dele, não o seu custo.</p>
           <p>E é exatamente aí que a maioria dos escritórios erra: decide o preço comparando com quem já errou a própria conta também.</p>
           <p>Seu preço vem do seu custo, da sua hora, da sua margem. Do concorrente, no máximo, vem referência de mercado. Nunca decisão.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Nunca calculei preço olhando pro concorrente, e isso mudou a forma como decido tudo no escritório.</p>
+          <p>"Me diz quanto vocês estão cobrando, que eu preciso mandar uma proposta ainda hoje."</p>
+          <p>A mensagem chegou de uma advogada que eu acompanho: proposta pra fechar no mesmo dia, sem saber quanto cobrar, e o número sendo montado a partir do que os outros cobram.</p>
           <p>Preço do concorrente te diz o preço dele, não o seu custo. A maioria dos escritórios erra exatamente aí: compara com quem também nunca fez essa conta direito.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle" style="font-style:italic;">Sem CTA — o loop de curiosidade é o próprio conteúdo.</p></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 03 · Dom 27/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Formato trivial (café)</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 03 · Dom 27/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">valor</span></div><h3>Formato trivial (café)</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Fala de estratégia enquanto executa algo do dia a dia. Contraste entre atividade banal e conteúdo denso segura atenção sem edição complexa — o formato mais barato da série, dá pra gravar em lote.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, estilo vlog, luz natural, no máximo 1-2 cortes de continuidade. 30 a 45 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, estilo vlog, luz natural, no máximo 1-2 cortes de continuidade. 50 a 65 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Enquanto eu tomo meu café, uma coisa que eu penso quase toda manhã: por que cobrar pelo tempo que um serviço dá trabalho nunca bate com o que o escritório precisa pra se sustentar?</p>
+          <p>Tem uma pergunta que eu me faço quase toda manhã, antes da primeira reunião, e ela não é jurídica.</p>
+          <p>Café passado, agenda do dia aberta aqui do lado. Prazo pra hoje, proposta pra revisar. É nesse intervalo que ela aparece: por que cobrar pelo tempo que um serviço dá trabalho nunca bate com o que o escritório precisa pra se sustentar?</p>
           <p>Eu fazia assim. Cobrava o que achava justo pelo esforço, sem olhar pro que sustenta a estrutura por trás. Hoje eu faço diferente: primeiro sei quanto custa manter o escritório funcionando, depois decido o preço.</p>
+          <p>Faz esse teste antes da sua próxima proposta: você sabe quanto custa manter o seu escritório aberto num mês em que nenhum cliente novo entra? Esse número é o começo de qualquer preço que você for cobrar.</p>
           <p>Não é cobrar mais. É saber, antes de cobrar, se aquele preço sustenta o escritório ou só ocupa a agenda.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Antes de qualquer atendimento, ainda tomo meu café pensando na mesma pergunta: esse preço paga a estrutura do escritório ou só ocupa a agenda?</p>
+          <p>Tem uma pergunta que eu me faço quase toda manhã, e ela não é jurídica.</p>
+          <p>Café passado, agenda do dia aberta do lado, primeira reunião chegando. É nesse intervalo que ela aparece: esse preço paga a estrutura do escritório ou só ocupa a agenda?</p>
           <p>Levei um tempo pra entender que cobrar pelo trabalho que um serviço dá nunca é a mesma conta que cobrar pelo que sustenta o escritório. São contas diferentes, e só uma delas mantém o negócio de pé.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle" style="font-style:italic;">Sem CTA — peça de valor puro, sustenta a série.</p></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 04 · Seg 28/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Exemplo familiar (Uber)</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 04 · Seg 28/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">valor</span></div><h3>Exemplo familiar (Uber)</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Exemplo cotidiano que todo mundo já viveu explicando um conceito técnico do método — valor da hora e margem sobre o preço final, os pontos que mais geram confusão.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, tripé fixo, plano médio, fundo neutro. 1-2 jump cuts só pra cortar pausa. 40 a 60 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, tripé fixo, plano médio, fundo neutro. 1-2 jump cuts só pra cortar pausa. 65 a 85 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Por que o Uber fica mais caro na hora do rush e ninguém acha um absurdo? Porque todo mundo aceita que hora de pico custa mais. Pouca gente aplica essa mesma lógica na própria hora de trabalho.</p>
-          <p>Hoje eu uso esse exemplo pra explicar o que quase nenhum advogado calcula direito: quanto vale a hora do escritório.</p>
-          <p>Não é o que parece razoável cobrar. É o custo de manter tudo funcionando, dividido pelas horas que você trabalha no mês. Esse número existe, quer você calcule ou não.</p>
-          <p>A margem segue a mesma lógica. Você não multiplica pelo que parece justo. Divide pelo que sobra depois de cobrir o custo. Pequena mudança na conta, grande mudança no resultado.</p>
+          <p>O aplicativo de corrida me cobrou quase o dobro numa sexta de chuva, e eu paguei sem reclamar.</p>
+          <p>Fim de tarde, chovendo, compromisso pra chegar. Pedi o carro, vi o preço, esperei uns minutos achando que ia baixar, tentei de novo. E paguei igual.</p>
+          <p>Ninguém acha isso um absurdo, porque todo mundo aceita que hora de pico custa mais. Pouca gente aplica essa mesma lógica na própria hora de trabalho.</p>
+          <p>Hoje eu uso esse exemplo pra explicar o que quase nenhum advogado calcula direito: quanto vale a hora do escritório. Não é o que parece razoável cobrar. É o custo de manter tudo funcionando, dividido pelas horas que você trabalha no mês.</p>
+          <p>Com número redondo: um escritório que custa vinte mil por mês e fatura cento e vinte horas tem hora de cento e sessenta e sete reais. É o que cada hora custa pra existir, antes de render um real. Serviço vendido abaixo disso, na hora, já nasce dando prejuízo. Esse número existe, quer você calcule ou não.</p>
+          <p>A margem segue a mesma lógica. Você não multiplica pelo que parece justo. Divide pelo que sobra depois de cobrir o custo.</p>
+          <p>Todo mundo aceita pagar mais caro por hora de pico. Menos você, na sua própria hora.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>O Uber fica mais caro na hora do rush e ninguém reclama que é absurdo. Todo mundo aceita que hora de pico custa mais, pra transporte.</p>
-          <p>Curioso que a maioria dos advogados nunca aplicou essa mesma lógica na própria hora de trabalho. O valor da hora do escritório não é o que parece razoável cobrar. É o custo de manter tudo funcionando, dividido pelas horas trabalhadas no mês.</p>
+          <p>O aplicativo de corrida me cobrou quase o dobro numa sexta de chuva, e eu paguei sem reclamar. Esperei uns minutos, tentei de novo, paguei mesmo assim. Ninguém acha isso absurdo: todo mundo aceita que hora de pico custa mais, pra transporte.</p>
+          <p>Curioso que a maioria dos advogados nunca aplicou essa mesma lógica na própria hora de trabalho. O valor da hora do escritório não é o que parece razoável cobrar. É o custo de manter tudo funcionando, dividido pelas horas trabalhadas no mês: um escritório que custa 20 mil e fatura 120 horas tem hora de 167 reais, antes de qualquer honorário virar lucro.</p>
+          <p>Todo mundo aceita pagar mais caro por hora de pico. Menos você, na sua própria hora.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle" style="font-style:italic;">Sem CTA — fecha reforçando o conceito.</p></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 05 · Ter 29/09 <span class="badge fmt">carrossel · 8 slides</span></div><h3>Preço pelo valor, não pelo trabalho</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 05 · Ter 29/09 <span class="badge fmt">carrossel · 10 slides</span> <span class="badge pilar">valor</span></div><h3>Preço pelo valor, não pelo trabalho</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Tem mês que o trabalho não para, o preço parece justo na hora de fechar, e no fim ainda sobra menos do que devia. Vivi isso antes de entender uma coisa.</li>
+          <li>O vazamento que eu procurava no extrato do escritório nunca existiu.</li>
+          <li>Fim do mês, extrato aberto. O trabalho não tinha parado nenhuma semana, e mesmo assim o número na tela era menor do que a canseira sugeria.</li>
+          <li>Eu refazia a lista do que tinha entregado, procurando onde o dinheiro escapou. Não tinha escapado: cada serviço foi cobrado pelo preço que pareceu justo na hora de fechar. Vivi anos nesse ciclo antes de entender uma coisa.</li>
           <li>Custo define o seu piso. Ele não define o seu preço.</li>
           <li>Eu montava preço olhando só pro trabalho que o serviço dava. Quanto tempo levava, quanta complexidade tinha. Parava aí, e achava que estava sendo justa.</li>
           <li>Só que o cliente não paga pelo trabalho que você teve. Paga pelo que aquilo resolve, evita ou destrava no negócio dele.</li>
           <li>Isso não tira a conta de custo do lugar dela. Sem saber quanto custa o seu escritório, você não tem piso nenhum. Só acha um número e torce.</li>
           <li>Depois que o piso está definido, a pergunta muda. Deixa de ser "quanto isso me custou" e passa a ser "quanto isso vale pra quem vai receber".</li>
           <li>Duas contas. Uma protege o escritório. A outra faz ele crescer. Fazer só uma não é economia, é deixar a outra metade decidir sozinha.</li>
-          <li>É esse tipo de conta que eu levo pro workshop de precificação, dia 24 de outubro.</li>
+          <li>É esse tipo de conta que eu levo pro Mapa do Honorário, dia 24 de outubro.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Fechava serviço, entregava tudo, e no fim do mês a sensação de trabalho não batia com o que sobrava. Levei anos pra entender uma diferença simples: custo define o piso, não o preço.</p>
+          <p>O vazamento que eu procurava no extrato do escritório nunca existiu.</p>
+          <p>Fim do mês, extrato aberto, e aquela conferência silenciosa: o trabalho não parou nenhuma semana, mas o número na tela não acompanha a canseira. Refiz muitas vezes a lista do que tinha entregado procurando onde o dinheiro escapava. Não escapava: cada serviço tinha sido cobrado pelo preço que pareceu justo na hora.</p>
+          <p>Levei anos pra entender uma diferença simples: custo define o piso, não o preço.</p>
           <p>Eu calculava o que cobrar olhando só pro trabalho que o serviço dava, e parava aí. O cliente nunca pagou por isso. Paga pelo que aquilo resolve, evita ou destrava no negócio dele.</p>
-          <p>Essa é uma das contas que eu levo pro workshop de precificação, dia 24 de outubro.</p>
+          <p>Essa é uma das contas que eu levo pro Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção — fecha citando data e nome do workshop, sem pedir DM.</p></div>
       </div>
     </div>
-  </div>
 
-  <!-- FASE 2: LOTE 1 -->
-  <div class="section-content" id="tab-f2">
-    <p class="eyebrow">30/09 – 06/10</p>
-    <h2 class="sec-title">Lote 1 · R$37</h2>
-    <p class="sec-sub">Objetivo da fase: abertura oficial da campanha. Se CPA ≤ R$45, escalar 20–30% a cada 2–3 dias — o conteúdo orgânico sustenta o tráfego pago com prova de competência.</p>
-
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 06 · Qua 30/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Bastidor em tempo real</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 06 · Qua 30/09 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">valor</span></div><h3>Bastidor em tempo real</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Acompanhar um processo real acontecendo em tempo real, sem cortes que escondam o trabalho de verdade. Ela percorre as etapas do Mapa TEJ num serviço real, sem cortar a parte chata de levantar custo e contar hora.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Tripé fixo, ângulo 3/4, enquadrando ela e a planilha/calculadora. Corte publicado de 45-60s com jump cuts marcando avanço de etapa, de propósito.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Tripé fixo, ângulo 3/4, enquadrando ela e a planilha/calculadora. Corte publicado de 95-110s com jump cuts marcando avanço de etapa, de propósito. É o reel mais longo da série: percorre as seis etapas inteiras, e nenhuma delas pode sair.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Vou calcular ao vivo quanto eu deveria cobrar por um serviço que fecho toda semana. Sem resposta pronta preparada antes, é a conta que eu mesma uso.</p>
-          <p>Primeiro: custo. Todo mês, antes de pensar em lucro, esse número sai da planilha. Aluguel, equipe, ferramenta.</p>
-          <p>Segundo: hora. Pego esse custo e divido pelas horas que o escritório trabalha no mês. É o que cada hora minha custa pra existir, antes de render um real.</p>
-          <p>Terceiro: esforço. Quanto tempo esse serviço exige de verdade, não o tempo que eu acho bonito ele levar.</p>
-          <p>Quarto: margem. Aqui é onde a maioria erra. Eu não multiplico pela margem. Divido pelo que sobra dela.</p>
-          <p>Vou parar aqui. Ainda faltam preço final e o limite de negociação, a faixa entre o mínimo que eu aceito e o valor que eu quero fechar.</p>
-          <p>Quer terminar essa conta comigo, ao vivo, no dia 24 de outubro? Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>Seis etapas e dez minutos separam o preço no chute do preço que sustenta o escritório.</p>
+          <p>Esse serviço entra no escritório toda semana. E por muito tempo o preço dele foi decidido do jeito que a maioria decide: repetindo o valor da última proposta e torcendo pra estar certo. Hoje eu vou fazer, na sua frente, a conta que eu deveria ter feito desde o início. Com números redondos de exemplo, do começo ao fim.</p>
+          <p>Primeiro: custo. Quanto o escritório custa por mês, com tudo dentro. Aluguel, equipe, ferramenta. Nesse exemplo, vinte mil reais.</p>
+          <p>Segundo: hora. Divido esse custo pelas horas que o escritório fatura no mês. Cento e vinte horas. Vinte mil dividido por cento e vinte: cada hora custa uns cento e sessenta e sete reais pra existir, antes de render um real.</p>
+          <p>Terceiro: esforço. Quanto tempo esse serviço exige de verdade, não o tempo que eu acho bonito ele levar. Aqui, seis horas. Seis vezes cento e sessenta e sete: praticamente mil reais. É o que esse serviço custa pra ser entregue.</p>
+          <p>Quarto: margem. Aqui é onde a maioria erra. Eu não multiplico pela margem. Divido pelo que sobra dela. Com trinta por cento, divido os mil por zero vírgula sete.</p>
+          <p>Quinto: preço. Mil, quatrocentos e vinte e oito reais. Esse é o menor preço que faz sentido cobrar por esse serviço.</p>
+          <p>Sexto: limite de negociação. O piso é esse mesmo valor, mil quatrocentos e vinte e oito. O teto, com a margem que eu quero de verdade, cinquenta por cento, é mil dividido por zero vírgula cinco: dois mil reais. Minha faixa de negociação vai de um número ao outro. Desconto dentro dela ainda paga o escritório. Abaixo dela, virou prejuízo.</p>
+          <p>Se o serviço que mais entra no seu escritório nunca passou por essas seis etapas, ele não foi calculado. Ele foi herdado da última proposta que você mandou.</p>
+          <p>Dez minutos de conta valem mais do que qualquer argumento depois que o cliente já viu o número.</p>
+          <p>No workshop, dia 24 de outubro, você faz essa mesma conta ao vivo, comigo do seu lado, com os números do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Toda semana eu fecho esse mesmo serviço no escritório e nunca tinha parado pra calcular se o preço que cobro paga a estrutura ou só ocupa a agenda.</p>
-          <p>Resolvi filmar essa conta como ela é, sem preparar resposta bonita antes. Comecei pelo custo, passei pela hora, cheguei na margem, e vou continuar nos próximos vídeos até fechar o preço final.</p>
-          <p>Quer fazer essa mesma conta comigo, ao vivo, no workshop de precificação, dia 24 de outubro? Manda MAPA no direct que eu te mando o link.</p>
+          <p>Seis etapas e dez minutos separam o preço no chute do preço que sustenta o escritório.</p>
+          <p>Esse serviço entra no escritório toda semana, e por muito tempo o preço dele foi decidido repetindo o valor da última proposta. Resolvi filmar a conta inteira, do custo ao limite de negociação, com números redondos de exemplo.</p>
+          <p>Escritório de 20 mil por mês, 120 horas faturáveis: hora de 167 reais. Serviço de 6 horas: mil reais de custo. Margem de 30%, dividindo por 0,7: preço de 1.428. Esse é o piso. Com margem de 50%, o teto vai a 2.000. A faixa de negociação fica pronta antes de o cliente pedir desconto.</p>
+          <p>Dez minutos de conta valem mais do que qualquer argumento depois que o cliente já viu o número.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, você faz essa mesma conta ao vivo, comigo do seu lado, com os números do seu escritório. Manda MAPA no direct que eu te mando o link.</p>
         </div></div>
-        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — entra no ponto em que a conta fica em aberto.</div></div>
+        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — a conta inteira foi entregue; o convite é refazer a mesma conta com os números do próprio escritório, ao vivo no workshop.</div></div>
         <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>Confirmar com a Soane</strong> qual serviço real ela topa usar de exemplo — nenhum número real do escritório entra no script.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 07 · Qui 01/10 <span class="badge fmt">carrossel · 8 slides</span></div><h3>Quanto custa a sua hora</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 07 · Qui 01/10 <span class="badge fmt">carrossel · 10 slides</span> <span class="badge pilar">valor</span></div><h3>Quanto custa a sua hora</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Você fecha um serviço, cobra o que parece justo, e no fim do mês não sabe dizer se aquela hora te pagou ou só ocupou a agenda.</li>
-          <li>A conta tem duas partes, e quase todo mundo faz só a primeira.</li>
-          <li>Parte um: quanto o escritório custa por mês. Aluguel, equipe, software, contador. Tudo que sai mesmo quando nenhum processo novo entra.</li>
-          <li>Divide esse custo pelas horas que o escritório efetivamente trabalha no mês. Isso é o custo da hora do escritório. O que cada hora custa pra existir, antes de qualquer honorário entrar.</li>
-          <li>Parte dois: quanto vale a sua hora como sócia. Essa não sai do custo. Sai da sua meta de retirada, mais o que a sua experiência agrega.</li>
+          <li>Existem duas contas dentro do valor da sua hora, e quase todo escritório faz só uma.</li>
+          <li>Reunião de proposta encerrada, valor fechado, aperto de mão. No caminho de volta, a pergunta que fica: essa hora que acabei de vender me pagou ou só ocupou a agenda?</li>
+          <li>Eu respondi essa pergunta no sentimento por muito tempo, porque nunca tinha calculado. A conta tem duas partes, e eu fazia só a primeira.</li>
+          <li>Parte um: quanto o escritório custa por mês. Aluguel, equipe, software, contador. Tudo que sai mesmo quando nenhum processo novo entra. Digamos: 20 mil reais.</li>
+          <li>Divide esse custo pelas horas que o escritório efetivamente fatura no mês. 20 mil dividido por 120 horas: 167 reais. É o que cada hora custa pra existir, antes de qualquer honorário entrar.</li>
+          <li>Parte dois: quanto vale a sua hora como sócia. Essa não sai do custo. Sai da sua meta de retirada, mais o que a sua experiência agrega. Meta de 15 mil por mês nas mesmas 120 horas: mais 125 reais por hora.</li>
+          <li>Soma as duas partes: 167 de custo, 125 de retirada. Essa hora precisa sair por pelo menos 292 reais pra pagar a estrutura e pagar você.</li>
           <li>São dois números diferentes. Um diz o que você não pode cobrar abaixo. O outro diz o que você deveria estar cobrando.</li>
           <li>Se você só tem o primeiro, sabe sobreviver. Não sabe crescer. Os dois precisam existir na sua planilha.</li>
-          <li>Quer fazer essa conta com os números reais do seu escritório? No workshop de precificação, dia 24 de outubro, a gente calcula ao vivo. Manda MAPA aqui no direct que eu te mando o link.</li>
+          <li>No Mapa do Honorário, dia 24 de outubro, você faz essa conta ao vivo, com os números reais do seu escritório e comigo do seu lado. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Fechei anos de serviço sem saber se aquela hora realmente pagava a estrutura ou só enchia a agenda. A conta que separa quem sobrevive de quem cresce tem duas partes, e a maioria só faz a primeira.</p>
-          <p>Custo mensal do escritório dividido pelas horas trabalhadas dá o custo da hora do escritório. Isso já existe, você calcule ou não. Falta a segunda parte: quanto vale a sua hora como sócia, que vem da sua meta de retirada, não do custo.</p>
-          <p>No workshop de precificação, dia 24 de outubro, eu calculo isso ao vivo com quem estiver lá. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>Existem duas contas dentro do valor da sua hora, e quase todo escritório faz só uma.</p>
+          <p>Reunião de proposta encerrada, valor fechado, aperto de mão. E no caminho de volta aquela pergunta sem resposta: essa hora que acabei de vender me pagou ou só ocupou a agenda? Respondi no sentimento por anos.</p>
+          <p>A conta tem duas partes. Custo mensal dividido pelas horas faturáveis dá o custo da hora: 20 mil por 120 horas, 167 reais. A segunda parte vem da sua meta de retirada como sócia: 15 mil nas mesmas 120 horas, mais 125. Somando, essa hora precisa sair por pelo menos 292 reais pra pagar a estrutura e pagar você.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, eu guio essa conta ao vivo com os números reais de quem estiver lá. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
-        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — entrega metade da conta, deixa a segunda em aberto.</div></div>
+        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — as duas partes da conta foram entregues; o convite é refazer com os números do próprio escritório.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 08 · Sex 02/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Contraste antes/depois</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 08 · Sex 02/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">impacto</span></div><h3>Contraste antes/depois</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Lei do contraste: "antes eu cobrava assim" x "depois do Mapa TEJ eu cobro assim" — mesma linha já validada na curadoria e nos criativos de anúncio.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, dois ângulos levemente diferentes marcando a virada de "antes" pra "depois" no meio da frase, corte seco nesse ponto. 30 a 45 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, dois ângulos levemente diferentes marcando a virada de "antes" pra "depois" no meio da frase, corte seco nesse ponto. 55 a 70 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Eu cobrava pelo trabalho que um serviço dava. O esforço, o tempo, a complexidade, e parava por aí.</p>
-          <p>Hoje cobro pelo que sustenta o escritório. A diferença não foi cobrar mais. Foi parar de calcular no escuro.</p>
-          <p>Essa mudança não veio de um dia pro outro. Veio de entender uma coisa simples: preço justo é o que mantém o negócio de pé, não o que parece razoável na hora.</p>
+          <p>Eu mandava proposta rápido pra não ter tempo de me arrepender do número.</p>
+          <p>Proposta na tela, cursor parado no campo do valor. Durante anos o meu processo era esse: estimar o esforço, pesar a complexidade, escolher um número que parecesse justo e enviar de uma vez.</p>
+          <p>Eu cobrava pelo trabalho que o serviço dava, e parava aí. Hoje cobro pelo que sustenta o escritório. A diferença não foi cobrar mais. Foi parar de calcular no escuro.</p>
+          <p>Se você manda proposta e continua com dúvida depois de enviar, não é insegurança sua. É conta faltando.</p>
+          <p>Preço justo é o que mantém o negócio de pé, não o que parece razoável na hora de fechar.</p>
           <p>Quer parar de calcular no escuro também? Manda MAPA aqui no direct que eu te mando o link do workshop, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Cobrava pelo trabalho que um serviço dava. Hoje cobro pelo que sustenta o escritório.</p>
-          <p>A diferença não foi cobrar mais, foi parar de calcular no escuro. O escritório é uma empresa, precisa funcionar como tal — e isso vale também pra como a gente decide o próprio preço.</p>
-          <p>Quer aprender a fazer essa conta? Workshop de precificação, dia 24 de outubro. Manda MAPA no direct que eu te mando o link.</p>
+          <p>Eu mandava proposta rápido pra não ter tempo de me arrepender do número.</p>
+          <p>Proposta aberta, cursor parado no campo do valor, e o ritual que se repetia: estimar o esforço, escolher um número que parecesse justo, enviar de uma vez. Cobrava pelo trabalho que um serviço dava. Hoje cobro pelo que sustenta o escritório.</p>
+          <p>A diferença não foi cobrar mais, foi parar de calcular no escuro. O escritório é uma empresa, precisa funcionar como tal. Isso vale também pra como a gente decide o próprio preço.</p>
+          <p>Quer aprender a fazer essa conta? Mapa do Honorário, meu workshop de precificação, dia 24 de outubro. Manda MAPA no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — nasce direto do ponto de virada, sem forçar.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 09 · Sáb 03/10 <span class="badge fmt">reels · reação (print) · 30-40s</span></div><h3>Margem não multiplica, divide</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 09 · Sáb 03/10 <span class="badge fmt">reels · reação (caixinha) · 55-70s</span> <span class="badge pilar">valor</span></div><h3>Margem não multiplica, divide</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação (tela sempre empilhada, topo/base — nunca lado a lado, o vídeo é vertical): mostra um erro real e comum circulando (post de empreendedorismo ensinando a "somar margem" errado) e ela corrige com autoridade, ao vivo.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print/tela do post real (ou recriação anonimizada de pergunta de mentorada, com autorização) fixo no bloco de cima. Câmera dela reagindo no bloco de baixo. Sem chroma key — é print estático + fala.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação (tela sempre empilhada, topo/base — nunca lado a lado, o vídeo é vertical): a dúvida clássica de margem vira pergunta de caixinha, e ela corrige a conta com autoridade, ao vivo. A pergunta é criada pela equipe a partir da dúvida documentada na curadoria — decisão de 29/08: nada de print de terceiro.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Arte da caixinha de perguntas (template visual dela, sistema Argila e Papel) com a pergunta fixa no bloco de cima. Câmera dela reagindo no bloco de baixo. Sem chroma key — é arte estática + fala. O gancho de abertura é falado por ela, direto pra câmera, antes de a caixinha subir.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p><strong>[topo — print do post]</strong> Vi esse post circulando essa semana ensinando a conta de margem assim: custo de mil, margem de trinta por cento, cobra mil e trezentos.</p>
-          <p><strong>[base — Soane reage]</strong> Só que essa conta tá errada, e é o erro mais comum que eu vejo. Se você cobra mil e trezentos com custo de mil, sobraram trezentos em cima de mil e trezentos. Isso é vinte e três por cento de margem real. Não trinta.</p>
+          <p><strong>[abertura — Soane]</strong> Essa é a conta que eu mais corrijo na mentoria. E ela parece certíssima.</p>
+          <p><strong>[topo — caixinha: "Pra ter 30% de margem é só somar 30% em cima do custo, né?"]</strong> Toda vez que eu abro caixinha sobre precificação, essa dúvida aparece. E quase sempre desse jeito: não como pergunta, como confirmação.</p>
+          <p><strong>[base — Soane reage]</strong> E eu entendo por que parece certo. Custo de mil, trinta por cento são trezentos, soma e cobra mil e trezentos. Só que essa conta tá errada. Se você cobra mil e trezentos com custo de mil, sobraram trezentos em cima de mil e trezentos. Isso é vinte e três por cento de margem real. Não trinta.</p>
           <p>A conta certa não multiplica, divide. Mil dividido por zero vírgula sete: mil, quatrocentos e vinte e oito. Cento e vinte e oito reais de diferença, só nesse serviço.</p>
-          <p>É uma das seis etapas que eu ensino no workshop de precificação, dia 24 de outubro.</p>
+          <p>Agora joga isso na sua rotina: se esse serviço sai quatro vezes por mês, são quinhentos e doze reais que somem todo mês, sem ninguém errar nada na entrega.</p>
+          <p>Margem que se soma é a margem que você acha que tem. Margem que se divide é a que você tem de verdade.</p>
+          <p>É uma das seis etapas que eu ensino no Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Vi esse post circulando ensinando a conta de margem errada: custo de mil, margem de trinta por cento, cobra mil e trezentos. Isso dá vinte e três por cento de margem real, não trinta.</p>
-          <p>A conta certa divide, não multiplica: mil dividido por 0,7 dá mil, quatrocentos e vinte e oito. Cento e vinte e oito reais de diferença, só nesse serviço.</p>
-          <p>Uma das seis etapas que eu ensino no workshop de precificação, dia 24 de outubro.</p>
+          <p>Essa é a conta que eu mais corrijo na mentoria, e ela parece certíssima.</p>
+          <p>Sempre que a caixinha abre falando de precificação, ela chega: "pra ter 30% de margem é só somar 30% em cima do custo, né?" Quase nunca como pergunta, quase sempre como confirmação. A conta: custo de mil, soma trezentos, cobra mil e trezentos. Parece certa. E dá vinte e três por cento de margem real, não trinta.</p>
+          <p>A conta certa divide, não multiplica: mil dividido por 0,7 dá mil, quatrocentos e vinte e oito. Cento e vinte e oito reais de diferença, só nesse serviço. Se ele sai quatro vezes por mês, são 512 reais que somem todo mês, sem ninguém errar nada na entrega.</p>
+          <p>Margem que se soma é a margem que você acha que tem. Margem que se divide é a que você tem de verdade.</p>
+          <p>Uma das seis etapas que eu ensino no Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem MAPA — o conceito inteiro já foi entregue.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Print real do post (ou pergunta de mentorada anonimizada, com autorização) ainda precisa ser levantado antes de gravar — se citar perfil de terceiro, decidir se aparece atribuído ou só a tela, sem identificação.</div></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Produzir a arte da caixinha com a pergunta do roteiro (template visual dela). Não depende de material de terceiros — decisão do Daniel em 29/08: reação usa caixinha criada pela equipe ou notícia real, nunca print que exija autorização.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 10 · Dom 04/10 <span class="badge fmt">reels · reação (print) · 25-35s</span></div><h3>Pró-labore não é lucro</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 10 · Dom 04/10 <span class="badge fmt">reels · reação (caixinha) · 45-60s</span> <span class="badge pilar">valor</span></div><h3>Pró-labore não é lucro</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: uma DM real e recorrente ("tirei 8 mil, isso já é lucro?") vira o gancho — é quase citação literal da dúvida que a curadoria documenta como recorrente (pergunta 6).</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print estático da DM (anonimizada) fixo no bloco de cima, câmera dela reagindo embaixo. Sem chroma key.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: a dúvida sobre dinheiro que a curadoria documenta como a mais recorrente ("tirei 8 mil, isso já é lucro?") vira pergunta de caixinha criada pela equipe: nada de print de DM real.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Arte da caixinha de perguntas com a pergunta fixa no bloco de cima, câmera dela reagindo embaixo. Sem chroma key. O gancho de abertura é falado por ela, direto pra câmera, antes de a caixinha subir.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p><strong>[topo — print da DM]</strong> Peguei essa mensagem que recebi essa semana: "consegui tirar oito mil esse mês do escritório, isso já é lucro?"</p>
-          <p><strong>[base — Soane reage]</strong> Essa pergunta chega direto, toda semana, de gente diferente. Não é lucro.</p>
+          <p><strong>[abertura — Soane]</strong> "Consegui tirar oito mil esse mês do escritório. Isso já é lucro?"</p>
+          <p><strong>[topo — caixinha: "Consegui tirar 8 mil esse mês do escritório. Isso já é lucro?"]</strong> Essa pergunta aparece toda vez que eu abro caixinha sobre dinheiro. E quase sempre dá pra sentir a comemoração em quem manda.</p>
+          <p><strong>[base — Soane reage]</strong> Eu queria muito responder que sim. Mas não é lucro.</p>
           <p>Pró-labore é o seu salário. Entra na conta antes de qualquer resultado, com valor fixo definido por você. Lucro é o que sobra depois de pagar tudo, incluindo você.</p>
-          <p>Se você tira do escritório só o que sobrou no fim do mês, ainda não sabe se ele dá lucro de verdade. É uma das primeiras coisas que eu reviso no workshop de precificação, dia 24 de outubro.</p>
+          <p>Se você tira do escritório só o que sobrou no fim do mês, ainda não sabe se ele dá lucro de verdade. Enquanto o seu salário for o resto, o escritório não tem resultado. Tem sobra.</p>
+          <p>É uma das primeiras coisas que eu reviso no Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Essa mensagem chegou essa semana: "consegui tirar oito mil esse mês do escritório, isso já é lucro?" Essa pergunta chega direto, toda semana, de gente diferente.</p>
+          <p>"Consegui tirar oito mil esse mês do escritório, isso já é lucro?" Essa pergunta aparece toda vez que a caixinha abre falando de dinheiro, e quase sempre dá pra sentir a comemoração em quem manda. Por isso a resposta pede cuidado.</p>
           <p>Não é lucro. Pró-labore é o mesmo valor todo mês, antes de qualquer resultado: é seu salário, custo fixo. Lucro é o que sobra depois de pagar tudo, incluindo você.</p>
-          <p>É uma das primeiras coisas que eu reviso com quem participa do workshop de precificação, dia 24 de outubro.</p>
+          <p>Enquanto o seu salário for o resto, o escritório não tem resultado. Tem sobra.</p>
+          <p>É uma das primeiras coisas que eu reviso com quem participa do Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem MAPA.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Precisa ser DM genuína recebida por ela ou pela equipe, com autorização de quem mandou — não pode ser fabricada (contradiria o veto dela a "personagem de rede social" artificial, curadoria pergunta 21).</div></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Produzir a arte da caixinha com a pergunta do roteiro. A caixinha não atribui a fala a ninguém identificável, então não conflita com o veto a persona fabricada — e a dúvida é literalmente a documentada na curadoria.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 11 · Seg 05/10 <span class="badge fmt">carrossel · 9 slides</span></div><h3>Até onde dá pra ceder (piso e teto)</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 11 · Seg 05/10 <span class="badge fmt">carrossel · 11 slides</span> <span class="badge pilar">valor</span></div><h3>Até onde dá pra ceder (piso e teto)</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Numa negociação de honorário, é fácil ceder no calor da conversa e só depois descobrir se aquele valor ainda pagava a estrutura. Vivia isso toda negociação, antes de aprender uma coisa.</li>
+          <li>O silêncio de dois segundos depois do "consegue melhorar esse valor?" já me custou caro.</li>
+          <li>O cliente pergunta, do outro lado da mesa. A sala fica em silêncio, e nesse silêncio mora a decisão inteira.</li>
+          <li>Eu já cedi muitas vezes nesse momento, no calor da conversa. Só descobria depois, na planilha, se aquele valor ainda pagava a estrutura. Às vezes não pagava.</li>
           <li>Você não deveria entrar numa negociação de honorário com um número. Deveria entrar com dois.</li>
           <li>O primeiro é o preço que você quer. Calculado com a margem que faz o escritório crescer.</li>
           <li>O segundo é o piso. Calculado com a margem mínima que ainda paga a estrutura e deixa alguma coisa.</li>
-          <li>A distância entre os dois números é a sua faixa de negociação.</li>
-          <li>Tudo que estiver dentro dessa faixa, você pode ceder sem sair no prejuízo.</li>
+          <li>Com número redondo: um serviço que custa 1.000 reais pra existir. Piso com margem de 30%: 1.000 dividido por 0,7, dá 1.428. Teto com margem de 50%: 1.000 dividido por 0,5, dá 2.000.</li>
+          <li>A faixa de negociação desse serviço vai de 1.428 a 2.000. Tudo que estiver dentro dela, você pode ceder sem sair no prejuízo.</li>
           <li>Um centavo abaixo do piso, você não está negociando. Está financiando o cliente.</li>
           <li>Sem esses dois números, cada pedido de desconto vira decisão emocional, tomada na frente de quem está pagando.</li>
-          <li>Com eles, a decisão já estava tomada antes de você entrar na sala. A gente calcula esses dois números no workshop de precificação, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</li>
+          <li>Com eles, a decisão já estava tomada antes de você entrar na sala. No Mapa do Honorário, dia 24 de outubro, você calcula o seu piso e o seu teto com os números do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Cedia no calor da negociação e só depois descobria se aquele valor ainda pagava a estrutura. Não entre numa negociação de honorário com um número. Entre com dois: o que você quer e o piso que ainda paga a estrutura.</p>
-          <p>A distância entre eles é a sua faixa de negociação. Um centavo abaixo do piso já não é desconto, é financiar o cliente.</p>
-          <p>A gente calcula esses dois números com a sua realidade no workshop de precificação, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>"Consegue melhorar esse valor?" A pergunta chega, a sala fica dois segundos em silêncio, e nesse silêncio mora a decisão inteira. Já cedi muitas vezes nesse momento e só descobria depois, na planilha, se aquele valor ainda pagava a estrutura.</p>
+          <p>Não entre numa negociação de honorário com um número. Entre com dois. Num serviço que custa 1.000 reais: piso de 1.428 (margem de 30%, dividindo por 0,7) e teto de 2.000 (margem de 50%, dividindo por 0,5). A faixa de negociação vai de um ao outro. Um centavo abaixo do piso já não é desconto, é financiar o cliente.</p>
+          <p>A gente calcula esses dois números com a sua realidade no Mapa do Honorário, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — fecha no ponto em que a ferramenta vira prática.</div></div>
       </div>
     </div>
-
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 12 · Ter 06/10 <span class="badge fmt">reels · 40-55s</span></div><h3>O serviço rápido que dá prejuízo</h3></div>
-      <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Confissão de erro pessoal com reviravolta — nunca culpa quem assiste, culpa a própria conta que ela não fazia. Não virou formato de reação: o contraste é interno à própria história dela, não existe terceiro real pra reagir — forçar um print genérico só pra caber no formato soaria como reação encenada.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, tripé, plano médio, 1 corte na virada. 40 a 55 segundos.</p></div>
-        <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Eu tinha dois tipos de serviço no escritório. Um saía rápido. Outro dava um trabalho enorme. Por anos, cobrei errado os dois. Demorei pra entender por quê.</p>
-          <p>Esse eu entregava rápido, então cobrava barato. Parecia justo: pouco tempo, pouco preço. Só que rápido pra entregar não é barato pra existir. Aquele serviço usava a minha hora, com anos de repertório atrás dela. Eu cobrava pelo relógio e entregava conhecimento. Isso dava prejuízo.</p>
-          <p>Esse dava um trabalho enorme, então eu cobrava caro achando que estava sendo ousada. E era exatamente esse o serviço que sustentava o escritório.</p>
-          <p>Eu não sabia diferenciar os dois porque nunca tinha calculado nenhum deles. É esse tipo de conta que eu levo pro workshop de precificação, dia 24 de outubro.</p>
-        </div></div>
-        <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Eu tinha dois tipos de serviço no escritório: um saía rápido, outro dava trabalho enorme. Por anos cobrei errado os dois, e demorei pra entender por quê.</p>
-          <p>O rápido eu cobrava barato, parecia justo — só que rápido pra entregar não é barato pra existir: eu estava cobrando pelo relógio e entregando repertório, e isso dava prejuízo. O trabalhoso eu cobrava caro achando que estava sendo ousada, e era exatamente esse que sustentava o escritório.</p>
-          <p>Eu não sabia diferenciar os dois porque nunca tinha calculado nenhum deles. Levo essa conta pro workshop de precificação, dia 24 de outubro.</p>
-        </div></div>
-        <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem pedir DM.</p></div>
-      </div>
-    </div>
   </div>
 
-  <!-- FASE 3: LOTE 2 -->
-  <div class="section-content" id="tab-f3">
-    <p class="eyebrow">07/10 – 13/10</p>
-    <h2 class="sec-title">Lote 2 · R$47</h2>
-    <p class="sec-sub">Objetivo da fase: sustentar volume, monitorar o order bump. Conteúdo entra em ritmo de objeção e prova de autoridade.</p>
+  <!-- LOTE 2 -->
+  <div class="section-content" id="tab-f2">
+    <p class="eyebrow">06/10 – 16/10</p>
+    <h2 class="sec-title">Lote 2 · R$57</h2>
+    <p class="sec-sub">Objetivo da fase: sustentar volume e monitorar o order bump. O conteúdo entra em ritmo de objeção e prova de autoridade, e a primeira virada de preço (06/10) vira motivo real de aviso nos stories.</p>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 13 · Qua 07/10 <span class="badge fmt">reels · reação (print) · 30-40s</span></div><h3>Faturando mais e sobrando menos</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 12 · Ter 06/10 <span class="badge fmt">reels · 60-75s</span> <span class="badge pilar">impacto</span></div><h3>O serviço rápido que dá prejuízo</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: um desabafo real e recorrente vira o gancho — "cresce em demanda, não em lucratividade" é dificuldade nº3 documentada na curadoria.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print estático do comentário/DM (anonimizado) fixo no bloco de cima, ela reagindo embaixo. Sem chroma key.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Confissão de erro pessoal com reviravolta — nunca culpa quem assiste, culpa a própria conta que ela não fazia. Não virou formato de reação: o contraste é interno à própria história dela, não existe terceiro real pra reagir — forçar um print genérico só pra caber no formato soaria como reação encenada.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head, tripé, plano médio, 1 corte na virada. 60 a 75 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p><strong>[topo — print do comentário]</strong> Achei esse comentário: "faturei mais esse ano que no passado e não sei pra onde foi o dinheiro."</p>
-          <p><strong>[base — Soane reage]</strong> Vejo esse desabafo direto nas mentorias, e geralmente é uma coisa só: cresceu em demanda, não em lucratividade.</p>
-          <p>Mais cliente com o preço errado não corrige o preço errado. Multiplica ele.</p>
-          <p>Crescer em cima de preço mal calculado é a forma mais cansativa de ficar no mesmo lugar. É esse tipo de erro que eu destravo no workshop de precificação, dia 24 de outubro.</p>
+          <p>O serviço mais rápido do meu escritório foi, por anos, o que mais me deu prejuízo.</p>
+          <p>Dois serviços entregues na mesma semana. Um saiu numa tarde: um parecer que eu já tinha feito dezenas de vezes. O outro consumiu dias, reunião atrás de reunião. Na hora de cobrar, o rápido foi barato e o trabalhoso foi caro. Parecia óbvio. E eu cobrei errado os dois.</p>
+          <p>Esse eu entregava rápido, então cobrava barato. Só que rápido pra entregar não é barato pra existir. Aquele serviço usava a minha hora, com anos de repertório atrás dela. Eu cobrava pelo relógio e entregava conhecimento. Isso dava prejuízo.</p>
+          <p>Esse dava um trabalho enorme, então eu cobrava caro achando que estava sendo ousada. E era exatamente esse o serviço que sustentava o escritório.</p>
+          <p>Abre a sua tabela e procura: o serviço que você entrega mais rápido é quase sempre o mais barato da lista. E é o que mais usa o que você levou anos pra aprender.</p>
+          <p>Eu não sabia diferenciar os dois porque nunca tinha calculado nenhum deles.</p>
+          <p>Serviço rápido não é serviço barato. É serviço que você já aprendeu a fazer rápido.</p>
+          <p>É esse tipo de conta que eu levo pro Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Achei esse comentário: "faturei mais esse ano que no passado e não sei pra onde foi o dinheiro." Vejo esse desabafo direto nas mentorias.</p>
-          <p>Geralmente é uma coisa só: cresceu em demanda, não em lucratividade. Mais cliente com o preço errado não corrige o preço errado, multiplica ele.</p>
-          <p>É esse paradoxo que a gente resolve no workshop de precificação, dia 24 de outubro.</p>
+          <p>O serviço mais rápido do meu escritório foi, por anos, o que mais me deu prejuízo.</p>
+          <p>Dois serviços entregues na mesma semana: um saiu numa tarde, um parecer que eu já tinha feito dezenas de vezes; o outro consumiu dias e reuniões. Na hora de cobrar, o rápido foi barato e o trabalhoso foi caro. Parecia óbvio, e eu cobrei errado os dois.</p>
+          <p>O rápido eu cobrava barato. Só que rápido pra entregar não é barato pra existir: eu estava cobrando pelo relógio e entregando repertório, e isso dava prejuízo. O trabalhoso eu cobrava caro achando que estava sendo ousada, e era exatamente esse que sustentava o escritório.</p>
+          <p>Eu não sabia diferenciar os dois porque nunca tinha calculado nenhum deles. Serviço rápido não é serviço barato: é serviço que você já aprendeu a fazer rápido.</p>
+          <p>Levo essa conta pro Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem pedir DM.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Print real de comentário/DM (anonimizado) com autorização de quem escreveu — mesma exigência do Dia 10.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 14 · Qui 08/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Bastidor de mentoria</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 13 · Qua 07/10 <span class="badge fmt">reels · reação (caixinha) · 50-65s</span> <span class="badge pilar">impacto</span></div><h3>Faturando mais e sobrando menos</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Mini-arco de tensão e alívio — caso real de mentoria recontado, sem identificar cliente. A tensão é a incerteza do personagem, o alívio é a pergunta certa resolvendo.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head narrando, tripé, close no momento da virada ("aí eu perguntei..."). 1 corte estratégico. 45 a 60 segundos.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: o desabafo recorrente ("cresce em demanda, não em lucratividade", dificuldade nº3 da curadoria) vira mensagem de caixinha criada pela equipe — decisão de 29/08: nada de print de terceiro.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Arte da caixinha com o desabafo fixo no bloco de cima, ela reagindo embaixo. Sem chroma key. O gancho de abertura é falado por ela, direto pra câmera, antes de a caixinha subir.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Isso aconteceu numa mentoria essa semana. Um advogado ia dar desconto pra não perder um cliente. Antes de deixar ele decidir, perguntei uma coisa: esse preço, com desconto, ainda cobre o custo do serviço?</p>
-          <p>Ele não sabia. Ninguém tinha calculado isso antes. O desconto ia sair direto da conversa, no calor da negociação.</p>
-          <p>Fizemos a conta ali. O preço com desconto ficava abaixo do que o serviço custava pra existir. Não era desconto, era prejuízo disfarçado de flexibilidade.</p>
-          <p>Ele fechou com o preço real, sem desconto nenhum. E o cliente aceitou.</p>
-          <p>A pergunta que eu faço sempre antes de deixar alguém decidir sobre desconto é essa: esse número ainda paga a estrutura?</p>
-          <p>Quer saber que outras perguntas eu faço? Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p><strong>[abertura — Soane]</strong> Dá pra crescer o faturamento o ano inteiro e terminar com o extrato do ano passado.</p>
+          <p><strong>[topo — caixinha: "Faturei mais esse ano que no passado e não sei pra onde foi o dinheiro."]</strong> Esse desabafo cai na caixinha toda vez que o assunto é gestão. E eu sempre fico um tempo olhando, porque já ouvi essa mesma frase, com essas mesmas palavras, de mentorado meu.</p>
+          <p><strong>[base — Soane reage]</strong> O ano cresceu, entrou mais cliente, às vezes a equipe até aumentou. E o extrato termina parecido com o do ano anterior. Geralmente é uma coisa só: cresceu em demanda, não em lucratividade.</p>
+          <p>Mais cliente com o preço errado não corrige o preço errado. Multiplica ele.</p>
+          <p>Se o seu ano cresceu e o seu extrato não, o ponto não é quantidade de cliente. É o preço que entrou junto com cada um deles.</p>
+          <p>Crescer em cima de preço mal calculado é a forma mais cansativa de ficar no mesmo lugar.</p>
+          <p>É esse tipo de erro que eu destravo no Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Aconteceu numa mentoria essa semana: um advogado ia dar desconto pra não perder um cliente, sem saber se aquele preço, já com desconto, ainda cobria o custo do serviço.</p>
-          <p>Fizemos a conta ali, na hora. Não cobria. Não era desconto, era prejuízo disfarçado de flexibilidade.</p>
-          <p>Quer saber quais outras perguntas eu faço nesse tipo de situação? Manda MAPA no direct que eu te mando o link do workshop.</p>
+          <p>Dá pra crescer o faturamento o ano inteiro e terminar com o extrato do ano passado.</p>
+          <p>"Faturei mais esse ano que no passado e não sei pra onde foi o dinheiro." Esse desabafo cai na caixinha toda vez que o assunto é gestão, e eu sempre fico um tempo olhando: já ouvi essa mesma frase de mentorado meu. O ano cresce, entra mais cliente, e o extrato termina parecido com o do ano anterior.</p>
+          <p>Geralmente é uma coisa só: cresceu em demanda, não em lucratividade. Mais cliente com o preço errado não corrige o preço errado, multiplica ele.</p>
+          <p>Crescer em cima de preço mal calculado é a forma mais cansativa de ficar no mesmo lugar.</p>
+          <p>É esse paradoxo que a gente resolve no Mapa do Honorário, dia 24 de outubro.</p>
+        </div></div>
+        <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem pedir DM.</p></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Produzir a arte da caixinha com o desabafo do roteiro — mesma regra do Dia 10, sem depender de material de terceiros.</div></div>
+      </div>
+    </div>
+
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 14 · Qui 08/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">valor</span></div><h3>Bastidor de mentoria</h3></div>
+      <div class="day-body">
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Mini-arco de tensão e alívio — caso real de mentoria recontado, sem identificar cliente. A tensão é a incerteza do personagem, o alívio é a pergunta certa resolvendo.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head narrando, tripé, close no momento da virada ("aí eu perguntei..."). 1 corte estratégico. 65 a 85 segundos.</p></div>
+        <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
+          <p>Cento e trinta reais de prejuízo a cada entrega. Era esse o tamanho do desconto que ele ia dar sem saber.</p>
+          <p>Encontro de mentoria, essa semana. Um advogado chegou com o assunto já decidido: o cliente mais antigo dele tinha pedido desconto pra renovar, e ele ia dar. A decisão vinha do receio de perder o cliente, não de uma conta.</p>
+          <p>Antes de deixar ele decidir, perguntei uma coisa: esse preço, com desconto, ainda cobre o custo do serviço? Ele não sabia. Ninguém tinha calculado isso antes. O desconto ia sair direto da conversa, no calor da negociação.</p>
+          <p>Fizemos a conta ali. Vou trocar os números pra preservar o caso, mas a proporção era essa: um serviço que custa dois mil reais pra existir, vendido a dois mil e duzentos. Com quinze por cento de desconto, cai pra mil oitocentos e setenta. Cento e trinta reais de prejuízo a cada entrega. Não era desconto, era prejuízo disfarçado de flexibilidade.</p>
+          <p>Ele fechou com o preço real, sem desconto nenhum. E o cliente aceitou.</p>
+          <p>A pergunta que eu faço sempre antes de deixar alguém decidir sobre desconto é essa: esse número ainda paga a estrutura? No Mapa do Honorário, dia 24 de outubro, você faz essa verificação com os números do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</p>
+        </div></div>
+        <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
+          <p>130 reais de prejuízo a cada entrega: era esse o tamanho do desconto que ele ia dar sem saber.</p>
+          <p>Encontro de mentoria essa semana: um advogado com a resposta pronta, ia dar desconto pra não perder o cliente mais antigo dele. Antes de decidir, uma pergunta: esse preço, com desconto, ainda cobre o custo do serviço? Ele não sabia.</p>
+          <p>Fizemos a conta ali, na hora (números trocados pra preservar o caso, proporção real): serviço que custa 2.000 pra existir, vendido a 2.200. Com 15% de desconto, cai pra 1.870. Prejuízo de 130 reais a cada entrega. Ele manteve o preço cheio, e o cliente aceitou.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, você faz essa mesma verificação com os números do seu escritório. Manda MAPA no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — convite direto pra continuar a conversa no direct.</div></div>
         <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>Autorização do mentorado</strong>, mesmo anonimizado, antes de gravar.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 15 · Sex 09/10 <span class="badge fmt">carrossel · 8 slides</span></div><h3>Como responder "achei caro"</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 15 · Sex 09/10 <span class="badge fmt">carrossel · 10 slides</span> <span class="badge pilar">valor</span></div><h3>Como responder "achei caro"</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Cliente diz "achei caro" e o coração aperta um pouco. É o meio segundo em que você decide entre ceder ou perder o cliente.</li>
+          <li>"Achei caro." Duas palavras que já me fizeram baixar preço no susto.</li>
+          <li>A reunião ia bem. Eu tinha explicado o serviço, o cliente concordava com tudo. Aí eu falei o valor, e do outro lado veio um silêncio, seguido das duas palavras.</li>
+          <li>O coração aperta, e nesse meio segundo a gente decide entre ceder na hora ou correr o risco de perder o cliente. Levei tempo pra aprender que essa resposta tem técnica.</li>
           <li>Quando o cliente diz que achou caro, a pior resposta possível é baixar o preço na hora.</li>
           <li>A segunda pior é justificar quanto trabalho aquilo dá.</li>
           <li>"Achei caro" quase nunca é sobre o número. É sobre não enxergar o que está comprando.</li>
-          <li>A resposta que funciona começa com uma pergunta: caro comparado com o quê?</li>
-          <li>Às vezes ele comparou com outro orçamento. Às vezes com o que imaginou antes de te procurar. Às vezes com o valor da causa.</li>
-          <li>São três conversas diferentes, e você só sabe qual delas depois de perguntar.</li>
-          <li>Depois disso, você não defende preço, mostra consequência. No workshop de precificação, dia 24 de outubro, a gente treina essas respostas com casos reais. Manda MAPA aqui no direct que eu te mando o link.</li>
+          <li>A resposta que funciona começa com uma pergunta: caro comparado com o quê? Às vezes ele comparou com outro orçamento. Às vezes com o que imaginou antes de te procurar. Às vezes com o valor da causa.</li>
+          <li>São três conversas diferentes. Comparou com outro orçamento: você diferencia a entrega, mostra o que só a sua proposta cobre. Comparou com o que imaginou: você mostra o risco que ele não tinha visto. Comparou com o valor da causa: você mostra o custo de perder.</li>
+          <li>Em nenhuma delas você defende preço. Você mostra consequência.</li>
+          <li>No Mapa do Honorário, dia 24 de outubro, a gente treina essas respostas com casos reais. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Aquele segundo em que o cliente diz "achei caro" e você sente vontade de ceder na hora. Eu conheço bem essa sensação.</p>
-          <p>Quando isso acontece, a pior resposta é baixar o preço na hora. A segunda pior é justificar quanto trabalho aquilo deu. A resposta que funciona começa com uma pergunta, e ela revela qual das três conversas você está tendo.</p>
-          <p>No workshop de precificação, dia 24 de outubro, a gente treina essas respostas com casos reais. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>"Achei caro." Duas palavras que já me fizeram baixar preço no susto.</p>
+          <p>A reunião ia bem, o cliente concordava com tudo, até eu falar o valor. Aí veio o silêncio, e as duas palavras. Conheço bem o aperto desse meio segundo, entre ceder na hora ou sustentar o número.</p>
+          <p>A pior resposta é baixar o preço na hora. A segunda pior é justificar quanto trabalho aquilo deu. A que funciona começa com uma pergunta: caro comparado com o quê? Se foi com outro orçamento, você diferencia a entrega. Se foi com o que ele imaginou, você mostra o risco que ele não viu. Se foi com o valor da causa, você mostra o custo de perder.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, a gente treina essas respostas com casos reais. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
-        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — a objeção nº1 vira convite pra aprender a resposta inteira ao vivo.</div></div>
+        <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — a resposta inteira foi entregue; o workshop é onde ela é treinada com casos reais.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 16 · Sáb 10/10 <span class="badge fmt">reels · reação (print) · 30-40s</span></div><h3>Por que você é comparado por preço</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 16 · Sáb 10/10 <span class="badge fmt">reels · reação (notícia) · 45-55s</span> <span class="badge pilar">valor</span></div><h3>Por que você é comparado por preço</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: post real de empresário reclamando de propostas iguais vira o gancho — dificuldade nº1 da persona, documentada na curadoria.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print estático do post/DM (anonimizado) fixo no bloco de cima, ela reagindo embaixo. Sem chroma key. Fechamento mais lento (últimos 8-10s sem corte) pra deixar a virada respirar.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: uma notícia real (dado oficial da OAB: 1 advogado a cada 164 habitantes) vira o gancho pra dificuldade nº1 da persona, a comparação por preço — decisão de 29/08: reação usa notícia real ou caixinha, nunca print que exija autorização.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print da manchete da matéria (com a fonte visível) fixo no bloco de cima, ela reagindo embaixo. Sem chroma key. O gancho de abertura é falado por ela, direto pra câmera, antes de a manchete subir. Fechamento mais lento (últimos 8-10s sem corte) pra deixar a virada respirar.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p><strong>[topo — print do post]</strong> Vi esse post: "recebi três propostas de advogado, todas pareciam a mesma coisa, fechei com a mais barata."</p>
-          <p><strong>[base — Soane reage]</strong> Isso não é falta de competência de quem perdeu a proposta. É que as três descreviam esforço, não consequência.</p>
+          <p><strong>[abertura — Soane]</strong> Um advogado pra cada cento e sessenta e quatro brasileiros. É com esse número que a sua proposta compete.</p>
+          <p><strong>[topo — manchete: "Brasil tem 1 advogado a cada 164 habitantes" (OAB)]</strong> O dado é da própria OAB: mais de um milhão e trezentos mil advogados no país. Quando eu li, não pensei em concorrência. Pensei nas propostas que eu leio toda semana na mentoria.</p>
+          <p><strong>[base — Soane reage]</strong> Porque num mercado desse tamanho, o cliente recebe três propostas e as três parecem a mesma coisa: descrevem esforço, não consequência. E ele fecha com a mais barata. Não por falta de competência de quem perdeu.</p>
           <p>Quando três documentos dizem a mesma coisa, o número vira o único critério. A proposta que vence mostra o que o cliente perde se aquilo for malfeito.</p>
-          <p><strong>[fechamento lento, sem corte]</strong> A saída não é baixar o preço. É fazer a sua proposta responder o que as outras duas não responderam. É desse tipo de posicionamento que eu falo no workshop de precificação, dia 24 de outubro.</p>
+          <p><strong>[fechamento lento, sem corte]</strong> A saída não é baixar o preço. É fazer a sua proposta responder o que as outras duas não responderam. É desse tipo de posicionamento que eu falo no Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Vi esse post: "recebi três propostas de advogado, todas pareciam a mesma coisa, fechei com a mais barata." Isso não é falta de competência de quem perdeu.</p>
-          <p>As três descreviam esforço, não consequência. Quando três documentos dizem a mesma coisa, o número vira o único critério. A proposta que vence mostra o que o cliente perde se aquilo for malfeito.</p>
-          <p>A saída não é baixar o preço, é fazer sua proposta responder o que as outras duas não responderam. Levo esse assunto pro workshop de precificação, dia 24 de outubro.</p>
+          <p>Um advogado pra cada 164 brasileiros. É com esse número que a sua proposta compete.</p>
+          <p>O dado é da própria OAB: mais de 1,3 milhão de advogados no país. Quando eu li, não pensei em concorrência. Pensei nas propostas que eu leio toda semana na mentoria. Num mercado desse tamanho, o cliente recebe três propostas, as três parecem a mesma coisa, e ele fecha com a mais barata. Não por falta de competência de quem perdeu.</p>
+          <p>O padrão que se repete nas propostas: descrever esforço, não consequência. Quando três documentos dizem a mesma coisa, o número vira o único critério. A proposta que vence mostra o que o cliente perde se aquilo for malfeito.</p>
+          <p>A saída não é baixar o preço, é fazer sua proposta responder o que as outras duas não responderam. Levo esse assunto pro Mapa do Honorário, dia 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem pedir DM.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Post público real de empresário reclamando (mais fácil de achar genuíno, não precisa envolver proposta jurídica de verdade) ou DM de mentorado com autorização.</div></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Capturar o print da matéria com a fonte visível. Dado oficial do Conselho Federal da OAB ("Brasil tem 1 advogado a cada 164 habitantes", oab.org.br — o total passa de 1,3 milhão de inscritos). Antes de gravar, conferir se saiu dado mais recente e ajustar o número falado se for o caso.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 17 · Dom 11/10 <span class="badge fmt">carrossel · 7 slides</span></div><h3>Cobrar barato pra captar cliente</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 17 · Dom 11/10 <span class="badge fmt">carrossel · 8 slides</span> <span class="badge pilar">opinião</span></div><h3>Cobrar barato pra captar cliente</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Agenda cheia, telefone tocando, e ainda assim você sente que tá se afogando em cliente que só quer desconto.</li>
           <li>Cobrar barato pra captar cliente é um plano que funciona até funcionar.</li>
-          <li>Quando funciona, você tem agenda cheia de cliente que veio pelo preço.</li>
+          <li>Uma mentorada me descreveu o escritório dela assim: agenda cheia, telefone tocando, prazo empilhado. Visto de fora, indo muito bem.</li>
+          <li>De dentro, outra história: cada cliente novo chegava perguntando o preço antes do problema e pedindo desconto antes da proposta.</li>
+          <li>Era o plano funcionando. Quando cobrar barato dá certo, ele entrega exatamente isso: uma agenda cheia de cliente que veio pelo preço.</li>
           <li>Esse cliente não fica quando o preço sobe.</li>
-          <li>Aí sobram duas opções, e as duas são ruins. Manter o preço baixo, sem margem pra contratar, melhorar ou respirar. Ou subir o preço e perder a base inteira que você construiu.</li>
+          <li>Sobram duas opções, as duas ruins. Manter o preço baixo, sem margem pra contratar, melhorar ou respirar. Ou subir o preço e perder a base inteira que você construiu.</li>
           <li>Preço de entrada serve, com prazo e com critério. O problema é ele virar modelo.</li>
           <li>Preço baixo atrai. O problema é o que ele atrai.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Agenda cheia, telefone tocando sem parar, e a sensação de estar se afogando em cliente que só quer desconto. Reconheço esse ciclo.</p>
-          <p>Cobrar barato pra captar cliente é um plano que funciona até funcionar. Quando dá certo, você tem agenda cheia de quem veio pelo preço.</p>
+          <p>Cobrar barato pra captar cliente é um plano que funciona até funcionar.</p>
+          <p>Uma mentorada me descreveu o escritório dela assim: agenda cheia, telefone tocando, prazo empilhado. Visto de fora, indo muito bem. De dentro, cada cliente novo chegava perguntando o preço antes do problema e pedindo desconto antes da proposta. Era o plano funcionando: agenda cheia de quem veio pelo preço.</p>
           <p>E quem veio pelo preço não fica quando o preço sobe. Preço baixo atrai. O problema é o que ele atrai.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Nenhum — fecha em frase opinativa pra gerar comentário.</p></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 18 · Seg 12/10 <span class="badge fmt">reels · reação (print) · 35-50s</span></div><h3>Vender não fere a ética</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 18 · Seg 12/10 <span class="badge fmt">reels · reação (caixinha) · 55-70s</span> <span class="badge pilar">opinião</span></div><h3>Vender não fere a ética</h3></div>
       <div class="day-body">
-        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: comentário real e comum na própria categoria ("vender é picareta") vira gancho pra opinião forte dela — objeção nomeada na curadoria (pergunta 11). Único dia que entra na leva de reação sem ter contraste próprio no roteiro; substitui o Dia 12 (que ficou só como talking head).</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Print (ou screen recording rolando até o comentário) fixo no bloco de cima, ela reagindo com tom assertivo embaixo. Sem chroma key. Plano-sequência sem cortes no bloco de baixo.</p></div>
+        <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Formato de reação: a objeção nomeada na curadoria (pergunta 11, "vender fere a ética") vira pergunta de caixinha criada pela equipe, e ela responde com opinião forte. Único dia que entra na leva de reação sem ter contraste próprio no roteiro; substitui o Dia 12 (que ficou só como talking head).</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Arte da caixinha com a pergunta fixa no bloco de cima, ela reagindo com tom assertivo embaixo. Sem chroma key. O gancho de abertura é falado por ela, direto pra câmera, antes de a caixinha subir. Plano-sequência sem cortes no bloco de baixo.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p><strong>[topo — print do comentário]</strong> Vi esse comentário num grupo de advogados: "quem vende é picareta, cobrar bem fere a ética da profissão."</p>
+          <p><strong>[abertura — Soane]</strong> "Quem vende é picareta." Já perdi a conta de quantas vezes ouvi isso de advogado bom.</p>
+          <p><strong>[topo — caixinha: "Vender serviço jurídico assim não fere a ética da profissão?"]</strong> Essa pergunta volta sempre que eu falo de preço aqui. Às vezes como dúvida sincera, às vezes como acusação.</p>
           <p><strong>[base — Soane reage]</strong> Discordo, e discordo há vinte anos.</p>
           <p>Existe uma diferença entre captação de clientela, que é vedada, e desenvolvimento comercial, que é responsabilidade de quem administra um negócio.</p>
           <p>Saber apresentar o próprio trabalho. Explicar o que está incluso. Conduzir uma conversa de proposta até uma decisão. Nada disso é mercantilizar a advocacia.</p>
+          <p>E você já faz isso. Toda vez que explica um risco pro cliente e ele te contrata por causa da explicação, teve venda ali. Ela só não tinha nome.</p>
           <p>O que diminui a profissão não é vender bem. É o advogado excelente que fecha o escritório porque nunca aprendeu a sustentar o próprio valor.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Vi esse comentário num grupo de advogados: "quem vende é picareta, cobrar bem fere a ética da profissão." Discordo, e discordo há vinte anos.</p>
-          <p>Captação de clientela é vedada. Desenvolvimento comercial é responsabilidade de quem administra um negócio. São coisas diferentes.</p>
+          <p>"Vender serviço jurídico assim não fere a ética da profissão?" Essa pergunta volta sempre que eu falo de preço por aqui, às vezes como dúvida sincera, às vezes como acusação. Discordo, e discordo há vinte anos.</p>
+          <p>Captação de clientela é vedada. Desenvolvimento comercial é responsabilidade de quem administra um negócio. São coisas diferentes, e você já faz a segunda: toda vez que explica um risco pro cliente e ele te contrata por causa da explicação, teve venda ali.</p>
+          <p>O que diminui a profissão não é vender bem. É o advogado excelente que fecha o escritório porque nunca aprendeu a sustentar o próprio valor.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Nenhum — opinião forte contra uma crença, fecha sem pedir nada.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Print genuíno de comentário/post público, com perfil de quem escreveu borrado/anonimizado — o objetivo é a ideia, não expor a pessoa.</div></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box">Produzir a arte da caixinha com a pergunta do roteiro. O gancho novo ("já perdi a conta de quantas vezes ouvi isso de advogado bom") é afirmação de experiência dela — confirmar com a Soane (listado na pendência 13).</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 19 · Ter 13/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span></div><h3>Marca de luxo → ponto real</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 19 · Ter 13/10 <span class="badge pronta">pronta</span> <span class="badge fmt">reels</span> <span class="badge pilar">opinião</span></div><h3>Marca de luxo → ponto real</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Cita marca conhecida (não celebridade) logo na abertura pra prender atenção antes de entregar o conteúdo verdadeiro.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Corte seco de abertura, plano-sequência do início ao fim. 30 a 40 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Corte seco de abertura, plano-sequência do início ao fim. 50 a 65 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
+          <p>Repara nas vitrines de novembro: as marcas mais caras são as únicas sem cartaz de desconto.</p>
+          <p>Todo ano eu vejo a mesma cena. Tudo entra em promoção, a minha caixa de e-mail lota de oferta, e as marcas de luxo ficam de fora.</p>
           <p>Marca de luxo não faz liquidação. Não é orgulho, é estratégia de precificação: baixar o preço destrói o valor que a marca levou anos pra construir.</p>
           <p>Restaurante caro também não coloca preço quebrado, tipo R$89,90. Preço redondo comunica outra coisa. Nada disso é coincidência.</p>
           <p>A advocacia também é precificação estratégica. A maioria dos escritórios só nunca aplicou essa lógica no próprio negócio.</p>
           <p>E o seu escritório, tem uma estratégia de preço ou só segue o que sempre cobrou?</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Marca de luxo não faz liquidação. Não é orgulho, é estratégia.</p>
+          <p>Repara nas vitrines de novembro: as marcas mais caras são as únicas sem cartaz de desconto.</p>
+          <p>Todo ano a mesma cena: tudo em promoção, caixa de e-mail lotada de oferta, e as marcas de luxo de fora. Marca de luxo não faz liquidação. Não é orgulho, é estratégia.</p>
           <p>Advocacia também é precificação estratégica, só que a maioria dos escritórios nunca decidiu isso de propósito.</p>
           <p>Me conta aqui embaixo: seu escritório tem uma estratégia de preço ou só segue o que sempre cobrou?</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Nenhum — termina em pergunta direta, gera comentário.</p></div>
       </div>
     </div>
-  </div>
 
-  <!-- FASE 4: LOTE 3 -->
-  <div class="section-content" id="tab-f4">
-    <p class="eyebrow">14/10 – 20/10</p>
-    <h2 class="sec-title">Lote 3 · R$57</h2>
-    <p class="sec-sub">Reta final: intensifica prova social, converte autoridade em urgência real a partir do dia 25.</p>
-
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 20 · Qua 14/10 <span class="badge fmt">reels · 45-60s</span></div><h3>O desconto que não era desconto</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 20 · Qua 14/10 <span class="badge fmt">reels · 80-100s</span> <span class="badge pilar">valor</span></div><h3>O desconto que não era desconto</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Nota de produção</div><div class="pending-box">Mecânica quase idêntica à Peça 6 (Dia 14 da fase anterior), só 6 dias antes. Caso trocado pra <strong>contrato de consultoria mensal com pedido de desconto por volume</strong> (em vez de cliente ameaçando sair), mantendo os números reais (15%, 6 minutos) — pra não soar reprise. <strong>Confirmar com a Soane</strong> se esse tipo de situação é plausível, já que é variação da mecânica, não caso documentado.</div></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head narrando, tripé, close na virada. 1 corte estratégico. 45 a 60 segundos.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Talking head narrando, tripé, close na virada. 1 corte estratégico. 80 a 100 segundos.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Cliente pede desconto pra manter contrato, e a vontade de não perder ele fala mais alto que a calculadora. Isso é ainda mais comum em contrato recorrente.</p>
-          <p>Recebi uma mensagem no grupo de mentoria essa semana. Uma advogada ia dar quinze por cento de desconto num contrato de consultoria mensal, porque o cliente disse que ia trazer mais volume de demanda.</p>
-          <p>Antes de ela responder, perguntei uma coisa: esse valor, já com o desconto, ainda cobre o custo daquele contrato por mês?</p>
-          <p>Ela não sabia. Ninguém tinha calculado isso, nem quando fechou o contrato pela primeira vez.</p>
-          <p>Fizemos a conta ali, em seis minutos. Com os quinze por cento, o valor mensal ficava abaixo do que aquele atendimento custava pra existir. Volume maior, no mesmo preço, ia significar mais prejuízo por mês, não menos.</p>
+          <p>O desconto pedido era de quinze por cento. O prejuízo ia ser de duzentos e cinquenta reais por mês, enquanto o contrato durasse.</p>
+          <p>A mensagem chegou no grupo da mentoria numa quinta à noite. Uma advogada com o contrato de consultoria mensal aberto na tela e o cliente esperando resposta: ele pedia o desconto pra renovar, prometendo trazer mais volume de demanda. Ela já ia responder que sim. A vontade de não perder o contrato fala mais alto que a calculadora, e em contrato recorrente isso é ainda mais comum.</p>
+          <p>Antes de ela responder, perguntei uma coisa: esse valor, já com o desconto, ainda cobre o custo daquele contrato por mês? Ela não sabia. Ninguém tinha calculado isso, nem quando fechou o contrato pela primeira vez.</p>
+          <p>Fizemos a conta ali, em seis minutos. Vou usar números redondos pra preservar o caso, mas a proporção era essa: contrato de cinco mil por mês, que custava quatro mil e quinhentos pra ser atendido. Com os quinze por cento de desconto, caía pra quatro mil duzentos e cinquenta. Duzentos e cinquenta reais de prejuízo, todo mês, enquanto o contrato durasse. E volume maior, no mesmo preço, não ia diluir esse prejuízo. Ia multiplicar.</p>
           <p>Ela mandou o valor cheio, com a justificativa do que estava incluso pra sustentar o volume extra. O cliente aceitou.</p>
-          <p>A pergunta que eu faço sempre antes de qualquer desconto em contrato recorrente é essa: esse número ainda paga a estrutura, mês após mês? Manda MAPA aqui no direct que eu te mando o link do workshop, dia 24 de outubro.</p>
+          <p>A pergunta que eu faço sempre antes de qualquer desconto em contrato recorrente é essa: esse número ainda paga a estrutura, mês após mês?</p>
+          <p>Desconto em serviço pontual você concede uma vez. Em contrato recorrente, você concede de novo todo mês, sem ninguém precisar pedir de novo.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, você faz essa conta com os números dos seus contratos. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Cliente pede desconto pra manter contrato, e a vontade de não perder ele fala mais alto que a calculadora. Recebi uma mensagem no grupo de mentoria essa semana: uma advogada ia dar quinze por cento de desconto num contrato de consultoria mensal, achando que o volume maior compensava.</p>
-          <p>Fizemos a conta em seis minutos. Não compensava. Com o desconto, o contrato ficava abaixo do custo, e mais volume no mesmo preço só aumentava o prejuízo por mês.</p>
-          <p>Quer aprender a fazer essa conta antes de assinar o próximo contrato recorrente? No workshop de precificação, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>O desconto pedido era de 15%. O prejuízo ia ser de 250 reais por mês, enquanto o contrato durasse.</p>
+          <p>A mensagem chegou no grupo da mentoria numa quinta à noite: uma advogada com o contrato aberto na tela e o cliente esperando resposta, prestes a ceder porque ele prometeu mais volume. Fizemos a conta em seis minutos, com números redondos pra preservar o caso.</p>
+          <p>Contrato de 5.000 por mês que custa 4.500 pra ser atendido. Com o desconto, cai pra 4.250: prejuízo de 250 reais todo mês, enquanto o contrato durar. E volume maior no mesmo preço não dilui o prejuízo, multiplica.</p>
+          <p>Ela mandou o valor cheio, justificando o que estava incluso, e o cliente aceitou.</p>
+          <p>Desconto em serviço pontual você concede uma vez. Em contrato recorrente, você concede de novo todo mês, sem ninguém precisar pedir de novo.</p>
+          <p>Quer fazer essa conta antes de assinar o próximo contrato recorrente? Mapa do Honorário, meu workshop de precificação, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span></div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 21 · Qui 15/10 <span class="badge fmt">post estático</span></div><h3>Depoimento — Lote 1/2</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 21 · Qui 15/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>Depoimento — Lote 1</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Print real do depoimento (mensagem, comentário ou áudio transcrito) emoldurado — moldura fina de 1px sobre papel, acento argila destacando uma frase.</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Quem decide preço sozinho, sem saber se acertou, sabe como pesa a dúvida. Essa mensagem chegou de quem garantiu vaga no workshop de precificação ainda no início da escada de preço.</p>
+          <p>Fechar o contrato não cura a dúvida de ter cobrado errado.</p>
+          <p>Decidir preço sozinho tem um peso específico: a proposta vai, o contrato fecha, e a dúvida fica o mês inteiro. Ninguém pra conferir a conta, ninguém pra dizer se aquele número paga a estrutura.</p>
+          <p>Essa mensagem chegou de quem garantiu vaga no Mapa do Honorário ainda no início da escada de preço.</p>
+          <p>Dúvida de preço não se resolve fechando mais contrato. Se resolve fazendo a conta uma vez.</p>
           <p>O workshop segue aberto até 24 de outubro, com o valor subindo a cada lote.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem MAPA.</p></div>
-        <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>O print ainda não existe</strong> — depende de comprador real do Lote 1/2 e autorização de uso. Não publicar sem esse dado real.</div></div>
+        <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>O print ainda não existe</strong> — depende de comprador real do Lote 1 e autorização de uso. Não publicar sem esse dado real.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 22 · Sex 16/10 <span class="badge fmt">carrossel · 8 slides</span></div><h3>Conselheiro x prestador pontual</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 22 · Sex 16/10 <span class="badge fmt">carrossel · 11 slides</span> <span class="badge pilar">impacto</span></div><h3>Conselheiro x prestador pontual</h3></div>
       <div class="day-body">
+        <div class="blk"><div class="bl">Enquadramento</div><p class="angle">Peça de impacto (convertida de opinião na rodada de 29/08). Abre pela identificação, não pela tese: a cena de ser chamada só depois do estrago vem inteira antes de qualquer conceito, e a diferença entre conselheiro e prestador pontual emerge da história. É a peça de alcance novo da última semana do Lote 2.</p></div>
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Já fui chamada só depois que o problema tinha estourado, nunca antes, pra evitar. Foi assim durante boa parte da minha carreira, até eu entender a diferença.</li>
-          <li>Tem uma diferença entre o advogado que o empresário chama depois do problema e o que ele chama antes de decidir.</li>
-          <li>O primeiro resolve. É competente, entrega, apaga o incêndio. E é pago por incêndio apagado.</li>
-          <li>O segundo participa da decisão. Entra antes, quando o risco ainda é hipótese, e o que ele evita nunca vira caso.</li>
+          <li>Nunca me ligaram pra dizer "ainda não deu problema".</li>
+          <li>A ligação chegava sempre do mesmo jeito. Sete da noite, voz apressada do outro lado: "preciso de você, deu problema." O contrato já assinado sem revisão. A sociedade já brigada. A multa já na mesa.</li>
+          <li>E eu resolvia. Desmontava o problema, negociava prazo, salvava o que dava pra salvar. O cliente agradecia muito, dizia que eu tinha salvado ele. Semanas depois ligava de novo, com outro problema já pronto.</li>
+          <li>Levei tempo pra reparar numa coisa: eu só entrava quando já não dava mais pra escolher nada. A decisão que criou aquele problema tinha sido tomada semanas antes, sem mim.</li>
+          <li>O empresário não me via como alguém pra consultar. Me via como alguém pra acionar. São dois lugares diferentes, e eu estava no segundo sem ter escolhido.</li>
+          <li>Quem apaga incêndio é pago por incêndio apagado. É urgente, é reconhecido na hora, e termina quando o fogo acaba.</li>
+          <li>Quem participa da decisão entra antes, quando o risco ainda é hipótese. O que ele evita nunca vira caso, e ninguém agradece do mesmo jeito por um problema que não aconteceu.</li>
           <li>A diferença entre os dois quase nunca é técnica. É que o segundo entendeu o negócio do cliente, não só o processo dele.</li>
-          <li>Quem apaga incêndio é comparado com outro bombeiro.</li>
-          <li>Quem participa da decisão não tem com quem ser comparado. É aqui que o preço muda.</li>
-          <li>É esse o conselheiro que eu ajudo você a virar no workshop de precificação, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</li>
+          <li>Bombeiro é comparado com outro bombeiro. Sempre vai ter um mais barato, mais rápido, mais disponível.</li>
+          <li>Quem senta na mesa antes da decisão não tem com quem ser comparado. É aqui que o preço muda.</li>
+          <li>Enquanto você for chamado só no dia do estrago, o seu preço vai ser o da urgência. Nunca o do que você evitou. É essa virada que a gente trabalha no Mapa do Honorário, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Fui chamada só depois que o problema já tinha estourado durante boa parte da minha carreira, nunca antes, pra evitar. Existe o advogado que o empresário chama depois do problema e o que ele chama antes de decidir. A diferença quase nunca é técnica.</p>
-          <p>Quem apaga incêndio é comparado com outro bombeiro. Quem participa da decisão não tem com quem ser comparado, e é aí que o preço muda.</p>
-          <p>No workshop de precificação, dia 24 de outubro, eu mostro como fazer essa virada. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>Nunca me ligaram pra dizer "ainda não deu problema".</p>
+          <p>A ligação chegava sempre do mesmo jeito: sete da noite, voz apressada, "preciso de você, deu problema." O contrato já assinado sem revisão, a sociedade já brigada, a multa já na mesa. E eu resolvia. O cliente agradecia, dizia que eu tinha salvado ele, e semanas depois ligava de novo com outro problema já pronto.</p>
+          <p>Levei tempo pra reparar que eu só entrava quando já não dava mais pra escolher nada. O empresário não me via como alguém pra consultar. Me via como alguém pra acionar.</p>
+          <p>Bombeiro é comparado com outro bombeiro: sempre tem um mais barato e mais disponível. Quem senta na mesa antes da decisão não tem com quem ser comparado.</p>
+          <p>Enquanto você for chamado só no dia do estrago, o seu preço vai ser o da urgência. Nunca o do que você evitou.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, eu mostro como fazer essa virada. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span></div></div>
       </div>
     </div>
+  </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 23 · Sáb 17/10 <span class="badge fmt">post estático</span></div><h3>Convite live tira-dúvida</h3></div>
+  <!-- LOTE 3 + EVENTO -->
+  <div class="section-content" id="tab-f3">
+    <p class="eyebrow">17/10 – 24/10</p>
+    <h2 class="sec-title">Lote 3 · R$67 + evento</h2>
+    <p class="sec-sub">Reta final: último lote, prova social e lembrete pesado pra sustentar o show-up. A urgência aqui é real — depois de 24/10 não existe próxima turma nem próximo preço.</p>
+
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 23 · Sáb 17/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>Convite live tira-dúvida</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Peça tipográfica pura, sem foto — "LIVE TIRA-DÚVIDA" em destaque (Besley), data/horário em IBM Plex Mono, uma linha de contexto.</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Ainda tem gente na dúvida se o Mapa TEJ serve pro tipo de escritório dela, ou em qual lote vale entrar.</p>
-          <p>Antes do workshop de precificação, vou abrir uma live só pra tirar essas dúvidas. [DATA/HORÁRIO A CONFIRMAR]. Fico esse tempo todo respondendo pergunta, sem corte.</p>
+          <p>"Funciona pra quem advoga sozinho?" Essa é só a primeira das três perguntas que mais chegam no meu direct.</p>
+          <p>As outras duas: "minha área é muito específica?" e "em qual lote vale entrar?". Responder uma a uma por escrito não dá conta, porque cada escritório tem um contexto.</p>
+          <p>Antes do Mapa do Honorário, vou abrir uma live só pra tirar essas dúvidas. [DATA/HORÁRIO A CONFIRMAR]. Fico esse tempo todo respondendo pergunta, sem corte.</p>
+          <p>Dúvida específica não cabe em legenda. Cabe em conversa.</p>
           <p>Guarda esse post pra não perder o horário.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Aviso de presença na live, sem MAPA.</p></div>
@@ -737,11 +863,15 @@
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 24 · Dom 18/10 <span class="badge fmt">carrossel · 9 slides</span></div><h3>O escritório é uma empresa</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 24 · Dom 18/10 <span class="badge fmt">carrossel · 12 slides</span> <span class="badge pilar">impacto</span></div><h3>O escritório é uma empresa</h3></div>
       <div class="day-body">
+        <div class="blk"><div class="bl">Enquadramento</div><p class="angle">Peça de impacto (convertida de argumento na rodada de 29/08). O slide 1 é quebra de padrão pela contradição que dói: escritório que cresce todo ano e para inteiro se uma pessoa sai por uma semana. A lista técnica das cinco obrigações continua completa, só entra depois da história.</p></div>
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Atender bem e faturar não é a mesma coisa que ter uma estrutura que aguenta crescer. Demorei a entender isso, enquanto segurava o escritório inteiro sozinha.</li>
+          <li>Meu escritório crescia todo ano. Se eu sumisse por uma semana, ele parava inteiro.</li>
+          <li>Audiência de manhã, reunião à tarde, prazo à noite. E no meio disso um cliente novo chegando por indicação, que era pra ser a melhor notícia do dia e chegava como mais uma coisa em cima da pilha.</li>
+          <li>Por fora, um escritório indo bem: cliente satisfeito, trabalho elogiado, agenda cheia. Por dentro, uma pessoa só segurando tudo, sem folga marcada e sem ninguém pra substituir.</li>
+          <li>Um dia eu fiz a conta que ninguém pede: quanto do escritório continuaria funcionando se eu ficasse trinta dias fora? Quase nada. Nem o atendimento, nem o preço, porque só eu sabia como cada número tinha sido decidido.</li>
           <li>O escritório é uma empresa e precisa funcionar como tal. Isso não é frase bonita. É uma lista de obrigações.</li>
           <li>Empresa conhece o próprio custo.</li>
           <li>Empresa sabe quanto vale a hora que vende.</li>
@@ -749,24 +879,29 @@
           <li>Empresa separa o dinheiro do dono do dinheiro do negócio.</li>
           <li>Empresa tem critério pra aceitar cliente.</li>
           <li>Nada disso é sobre deixar de ser advogado. A técnica continua sendo o produto, e sem ela não existe negócio nenhum.</li>
-          <li>Advogado que não é CLT já é empresário. A escolha não é essa. A escolha é se comportar como um. No workshop de precificação, dia 24 de outubro, a gente organiza essa lista inteira com os números do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</li>
+          <li>Advogado que não é CLT já é empresário. A escolha nunca foi essa. A escolha é se o escritório funciona por método ou funciona porque você aguenta. No Mapa do Honorário, dia 24 de outubro, a gente organiza essa lista inteira com os números do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Atendia bem, faturava, e ainda assim segurava o escritório inteiro sozinha, sem estrutura que aguentasse crescer. O escritório é uma empresa e precisa funcionar como tal. Não é frase bonita, é uma lista de obrigações: conhecer o custo, saber o valor da hora, definir margem antes de negociar, separar o dinheiro do dono do dinheiro do negócio, ter critério pra aceitar cliente.</p>
-          <p>Advogado que não é CLT já é empresário. A escolha não é essa. A escolha é se comportar como um.</p>
-          <p>No workshop de precificação, dia 24 de outubro, a gente organiza essa lista inteira com os números reais do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</p>
+          <p>Meu escritório crescia todo ano. Se eu sumisse por uma semana, ele parava inteiro.</p>
+          <p>Audiência de manhã, reunião à tarde, prazo à noite, e um cliente novo chegando por indicação no meio disso, que era pra ser a melhor notícia do dia e chegava como mais uma coisa na pilha. Por fora, escritório indo bem. Por dentro, uma pessoa só segurando tudo.</p>
+          <p>Um dia eu fiz a conta que ninguém pede: quanto continuaria funcionando se eu ficasse trinta dias fora? Quase nada. Nem o atendimento, nem o preço, porque só eu sabia como cada número tinha sido decidido.</p>
+          <p>O escritório é uma empresa e precisa funcionar como tal. Não é frase bonita, é uma lista de obrigações: conhecer o custo, saber o valor da hora, definir margem antes de negociar, separar o dinheiro do dono do dinheiro do negócio, ter critério pra aceitar cliente.</p>
+          <p>Advogado que não é CLT já é empresário. A escolha nunca foi essa. A escolha é se o escritório funciona por método ou funciona porque você aguenta.</p>
+          <p>No Mapa do Honorário, dia 24 de outubro, a gente organiza essa lista inteira com os números reais do seu escritório. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span></div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 25 · Seg 19/10 <span class="badge fmt">post estático</span></div><h3>Contagem regressiva</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 25 · Seg 19/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>Contagem regressiva</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Número grande "5 DIAS" (tratamento de dado do design system) + linha secundária com inscritos até aqui.</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Ainda decidindo se cabe entrar? Faltam 5 dias pro workshop de precificação. [Nº DE INSCRITOS — PUXAR PERTO DA DATA] pessoas já garantiram vaga.</p>
+          <p>Abrir o link, olhar, fechar, prometer voltar depois. Essa rotina termina em cinco dias.</p>
+          <p>Tem decisão que a gente empurra a semana inteira. Se o Mapa do Honorário está nessa lista, esse post é o lembrete prático: faltam 5 dias, e [Nº DE INSCRITOS — PUXAR PERTO DA DATA] pessoas já garantiram vaga.</p>
           <p>O lote atual fecha no dia do evento, 24 de outubro. Depois disso, não tem mais como entrar nessa turma.</p>
+          <p>O único preço que para de subir é o de quem já entrou.</p>
           <p>Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — escassez real (evento com data fixa), sem número inventado.</div></div>
@@ -774,94 +909,96 @@
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 26 · Ter 20/10 <span class="badge fmt">post estático</span></div><h3>Depoimento — Lote 2/3</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 26 · Ter 20/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>Depoimento — Lote 2</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Mesma estrutura do Dia 21 — print real emoldurado, comprador diferente.</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Ver quem vivia a mesma dúvida sobre preço e já deu o passo ajuda a decidir. Essa mensagem chegou de quem entrou no workshop de precificação já no meio da escada de preço.</p>
+          <p>A melhor resposta pra "será que vale pra mim?" nunca vem de quem vende. Vem de quem comprou.</p>
+          <p>Na dúvida entre entrar agora ou deixar pra depois, o que mais ajuda é ouvir quem estava no mesmo lugar: a mesma insegurança na hora de cobrar, a mesma sensação de trabalhar muito pro que sobra no fim do mês.</p>
+          <p>Essa mensagem chegou de quem entrou no Mapa do Honorário já no meio da escada de preço.</p>
+          <p>A dúvida sobre entrar é parecida com a dúvida na hora de cobrar: o que falta não é coragem, é a conta na mão.</p>
           <p>Ainda dá tempo de garantir vaga antes de 24 de outubro.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção, sem MAPA.</p></div>
         <div class="blk"><div class="bl">Pendência</div><div class="pending-box"><strong>O print ainda não existe</strong> — mesma condição do Dia 21.</div></div>
       </div>
     </div>
-  </div>
 
-  <!-- FASE 5: LOTE 4 + EVENTO -->
-  <div class="section-content" id="tab-f5">
-    <p class="eyebrow">21/10 – 24/10</p>
-    <h2 class="sec-title">Lote 4 · R$67 + evento</h2>
-    <p class="sec-sub">Últimas vagas, preço cheio, sequência pesada de lembrete pra sustentar show-up.</p>
-
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 27 · Qua 21/10 <span class="badge fmt">post estático</span></div><h3>Últimas vagas, preço cheio</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 27 · Qua 21/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>Últimas vagas, preço cheio</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Título "ÚLTIMAS VAGAS" / subtítulo "PREÇO CHEIO" — peça tipográfica de urgência, sem tabela de preço completa.</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Você foi adiando, esperando o momento certo, e o momento virou hoje. Esse é o último lote antes do workshop de precificação. Depois de hoje, o valor não muda mais, porque não tem mais lote. O próximo passo é o evento, dia 24 de outubro.</p>
-          <p>Se você ainda está decidindo, essa é a janela que sobrou.</p>
+          <p>Depois de hoje não existe lote seguinte. O próximo passo é o evento.</p>
+          <p>Talvez você tenha visto os primeiros vídeos dessa série em setembro. Acompanhou as contas, os casos, as perguntas de outubro. E foi deixando a decisão pra depois, esperando o momento certo. O momento virou hoje: esse é o último lote antes do Mapa do Honorário, e o valor não muda mais até o evento, dia 24 de outubro.</p>
+          <p>O valor do workshop para de subir hoje. O que não para é o mês que vem chegando com as mesmas propostas pra precificar.</p>
           <p>Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span> — escassez real: é literalmente o último lote e a data é fixa, nenhuma linguagem fabricada.</div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 28 · Qui 22/10 <span class="badge fmt">carrossel · 8 slides</span></div><h3>Recapitulação: as 4 perguntas do Mapa TEJ</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 28 · Qui 22/10 <span class="badge fmt">carrossel · 9 slides</span> <span class="badge pilar">valor</span></div><h3>Recapitulação: as 4 perguntas do Mapa TEJ</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Slides</div><ol class="slide-list">
-          <li>Pergunto pro advogado quanto custa a hora dele, e a resposta quase sempre vem em dúvida: "acho que", "mais ou menos". Isso já foi comigo também.</li>
-          <li>Antes do workshop, quatro perguntas que resumem o Mapa TEJ inteiro.</li>
-          <li>Um: quanto custa o seu escritório por mês, mesmo sem nenhum processo novo entrando.</li>
-          <li>Dois: quanto vale a sua hora, considerando o que você fatura e o que você quer retirar.</li>
-          <li>Três: qual é a sua margem real, calculada dividindo, não multiplicando.</li>
-          <li>Quatro: qual é o preço que sustenta o escritório hoje e ainda deixa ele crescer.</li>
-          <li>Se você respondeu as quatro sem hesitar, seu preço já está calculado. Se hesitou em alguma, é exatamente isso que a gente resolve no workshop.</li>
+          <li>"Quanto custa a sua hora?" A resposta que eu mais escuto começa com "acho que".</li>
+          <li>A cena se repete em quase toda conversa de mentoria: eu pergunto, o advogado hesita, e vem o "acho que", o "mais ou menos", o "nunca parei pra calcular".</li>
+          <li>Não é descuido. Essa conta não se ensina na faculdade e não aparece sozinha na rotina. Já foi assim comigo também. Antes do workshop, as quatro perguntas que resumem o Mapa TEJ, cada uma com o caminho da resposta.</li>
+          <li>Um: quanto custa o seu escritório por mês, mesmo sem processo novo entrando. A resposta sai da soma dos custos fixos: aluguel, equipe, software, contador, pró-labore.</li>
+          <li>Dois: quanto custa a sua hora. A resposta sai da divisão desse custo mensal pelas horas que o escritório efetivamente fatura.</li>
+          <li>Três: qual é a sua margem real. A resposta sai de dividir o custo do serviço por um menos a margem: pra 30%, divide por 0,7. Nunca de multiplicar.</li>
+          <li>Quatro: qual é o preço que sustenta e ainda faz crescer. A resposta sai da margem-alvo aplicada sobre a sua hora e o esforço real de cada serviço, com piso e teto definidos antes de negociar.</li>
+          <li>Se você respondeu as quatro com número, seu preço já está calculado. Se alguma resposta ainda está no "acho que", é essa conta que a gente faz juntos no workshop, com os seus números.</li>
           <li>Estamos no último lote antes do evento, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</li>
         </ol></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Pergunto pro advogado quanto custa a hora dele, e a resposta quase sempre vem em dúvida. Isso já foi comigo também. Quatro perguntas resumem o Mapa TEJ inteiro: quanto custa o seu escritório por mês, quanto vale a sua hora, qual é a sua margem real, e qual é o preço que sustenta o escritório e ainda deixa ele crescer.</p>
-          <p>Se você hesitou em alguma, é isso que a gente resolve no workshop de precificação.</p>
+          <p>Pergunto pro advogado quanto custa a hora dele e a resposta quase sempre começa com "acho que". Não é descuido: essa conta não se ensina na faculdade. Já foi assim comigo também.</p>
+          <p>Quatro perguntas resumem o Mapa TEJ, e cada uma tem caminho de resposta: quanto custa o escritório por mês (soma dos custos fixos), quanto custa a sua hora (custo dividido pelas horas faturáveis), qual é a margem real (custo do serviço dividido por um menos a margem, nunca multiplicado) e qual é o preço que sustenta e faz crescer (margem-alvo sobre a hora e o esforço, com piso e teto antes da negociação).</p>
+          <p>Se alguma resposta ainda está no "acho que", a gente faz essa conta juntos no workshop, com os seus números.</p>
           <p>Estamos no último lote antes do evento, dia 24 de outubro. Manda MAPA aqui no direct que eu te mando o link.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><div class="cta-box"><span class="cta-word">MAPA</span></div></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 29 · Sex 23/10 <span class="badge fmt">reels · 15-25s</span></div><h3>Amanhã é o dia</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 29 · Sex 23/10 <span class="badge fmt">reels · 20-30s</span> <span class="badge pilar">produto</span></div><h3>Amanhã é o dia</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">Por que esse formato</div><p class="angle">Urgência de véspera — o gancho é a proximidade da data. Foco em reduzir no-show de quem já comprou, não em vender.</p></div>
-        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, plano-sequência curto, pode ser em qualquer ambiente. 15 a 25 segundos — a mais curta do lote final.</p></div>
+        <div class="blk"><div class="bl">Como gravar</div><p class="angle">Celular na mão, plano-sequência curto, pode ser em qualquer ambiente. 20 a 30 segundos, a mais curta do lote final.</p></div>
         <div class="blk"><div class="bl">Roteiro</div><div class="script-box">
-          <p>Amanhã é o dia. O workshop de precificação que você separou na agenda finalmente acontece.</p>
-          <p>Às 9h, online, ao vivo. O link pra entrar vai estar fixado nos stories, e eu mando de novo amanhã cedo.</p>
+          <p>Amanhã, 9h, a gente faz a conta que você vem adiando.</p>
+          <p>O Mapa do Honorário que você separou na agenda finalmente acontece: online, ao vivo. O link pra entrar vai estar fixado nos stories, e eu mando de novo amanhã cedo.</p>
           <p>Separa antes uma calculadora e o valor aproximado do custo mensal do seu escritório. A gente vai usar isso na prática, com o seu número, não um exemplo genérico.</p>
+          <p>Amanhã a conta deixa de ser exemplo e passa a ser a sua.</p>
           <p>Te vejo lá.</p>
         </div></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Amanhã é o dia. O workshop de precificação que você separou na agenda finalmente acontece, às 9h, online, ao vivo.</p>
-          <p>O link fica fixado nos stories, e eu mando de novo amanhã cedo. Separa antes uma calculadora e o valor aproximado do custo mensal do seu escritório.</p>
+          <p>Amanhã, 9h, a gente faz a conta que você vem adiando.</p>
+          <p>O Mapa do Honorário que você separou na agenda finalmente acontece, online e ao vivo. O link fica fixado nos stories, e eu mando de novo amanhã cedo. Separa antes uma calculadora e o valor aproximado do custo mensal do seu escritório.</p>
+          <p>Amanhã a conta deixa de ser exemplo e passa a ser a sua.</p>
           <p>Te vejo lá.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Menção ao horário — não é peça de venda.</p></div>
       </div>
     </div>
 
-    <div class="day-card">
-      <div class="day-head"><div class="day-num">DIA 30 · Sáb 24/10 <span class="badge fmt">post estático</span></div><h3>É hoje</h3></div>
+<div class="day-card">
+      <div class="day-head"><div class="day-num">DIA 30 · Sáb 24/10 <span class="badge fmt">post estático</span> <span class="badge pilar">produto</span></div><h3>É hoje</h3></div>
       <div class="day-body">
         <div class="blk"><div class="bl">O que o card mostra</div><p class="angle">Tom pessoal de bom dia — "É HOJE" em destaque, "Workshop de Precificação", "9h · Online · Ao vivo".</p></div>
         <div class="blk"><div class="bl">Legenda</div><div class="caption-box">
-          <p>Bom dia. Hoje é o dia do workshop de precificação.</p>
-          <p>Se você chegou até aqui acompanhando esses 30 dias de conteúdo, já sabe que a conta que a gente vai fazer juntos hoje não é teórica. É com o seu número, o seu escritório, ao vivo.</p>
+          <p>Hoje a conta é com os seus números.</p>
+          <p>Bom dia. O dia do Mapa do Honorário chegou. Se você acompanhou esses 30 dias de conteúdo, viu essa conta pronta várias vezes; hoje ela é feita ao vivo, com o seu escritório.</p>
           <p>9h, online. O link está no rodapé desse post.</p>
         </div></div>
         <div class="blk"><div class="bl">CTA</div><p class="angle">Link direto no rodapé, sem fluxo MAPA — é dia do evento.</p></div>
       </div>
     </div>
   </div>
+
 
   <!-- PENDENCIAS -->
   <div class="section-content" id="tab-pend">
@@ -870,18 +1007,18 @@
     <p class="sec-sub">Nada aqui bloqueia começar a produzir — são confirmações pontuais, mais os pontos que o próprio time (Mariana, Camila, Beatriz) sinalizou durante o trabalho.</p>
     <div class="pend-list">
       <div class="pend-item"><span class="pend-num">01</span><div><strong>Peça 8 (Dia 1) pode já ter ido ao ar.</strong> A Mariana realocou as 4 peças prontas mais antigas (8, 7, 2, 3) pra abrir a série em 25/09, mas a Peça 8 estava datada originalmente pra 25/08 — dois dias antes desta rodada de trabalho. Se ela já foi publicada sob o calendário antigo, o Dia 1 precisa de um roteiro novo com a mesma função de abertura.</div></div>
-      <div class="pend-item"><span class="pend-num">02</span><div><strong>Escada de preço em revisão.</strong> Esta tabela usa a estrutura de 5 lotes hoje oficial (R$27→R$37→R$47→R$57→R$67). O conselho recomendou reduzir pra 3 lotes (R$47→R$57→R$67) — se confirmado, só a coluna de fase de cada dia recalcula; assunto, formato e etapa da jornada não mudam.</div></div>
-      <div class="pend-item"><span class="pend-num">03</span><div><strong>VSL x escada de preço.</strong> O roteiro aprovado pela cliente cita "de vinte e sete a sessenta e sete reais". Se a escada de 3 lotes for confirmada, esse trecho da fala precisa ser reescrito antes da gravação, não depois.</div></div>
+      <div class="pend-item"><span class="pend-num">02</span><div><strong>Escada de preço — resolvida em 01/09/2026.</strong> São <strong>3 lotes: R$47 (23/09–05/10) → R$57 (06/10–16/10) → R$67 (17/10–24/10)</strong>, decisão do Daniel, já refletida na landing publicada, na VSL v3 e nesta tabela. O recálculo mexeu só na coluna de fase e no agrupamento das abas; assunto, formato, pilar e etapa da jornada de cada dia continuam iguais. Falta produzir as artes e os avisos das duas viradas (06/10 e 17/10).</div></div>
+      <div class="pend-item"><span class="pend-num">03</span><div><strong>Preço e vaga nas falas — regra de gravação.</strong> A v3 da VSL diz só "a partir de quarenta e sete reais" e "as vagas são limitadas", nunca a escada inteira. Vale pro conteúdo também: nenhuma peça gravada cita valor de lote ou data de virada na fala. Preço vive em legenda e arte, que se trocam sem regravar. O teto real de vagas ainda precisa ser definido e comunicado na landing.</div></div>
       <div class="pend-item"><span class="pend-num">04</span><div><strong>Data e horário da live tira-dúvida (Dia 23)</strong> ainda não existem — dependem da agenda da Soane, só se sabe que cai na semana 14–20/10.</div></div>
-      <div class="pend-item"><span class="pend-num">05</span><div><strong>Prints de depoimento (Dias 21 e 26)</strong> não existem ainda — dependem de compradores reais do Lote 1/2 e 2/3, com autorização de uso. Não fabricar depoimento nem usar print genérico.</div></div>
+      <div class="pend-item"><span class="pend-num">05</span><div><strong>Prints de depoimento (Dias 21 e 26)</strong> não existem ainda — dependem de compradores reais dos Lotes 1 e 2, com autorização de uso. Não fabricar depoimento nem usar print genérico.</div></div>
       <div class="pend-item"><span class="pend-num">06</span><div><strong>Número de inscritos (Dia 25)</strong> só pode ser puxado perto da data, do checkout real.</div></div>
       <div class="pend-item"><span class="pend-num">07</span><div><strong>Dia 20 — novo contexto do caso de desconto.</strong> Mantém os números reais da história original (15%, 6 minutos) mas muda o cenário pra "contrato recorrente com pedido de desconto por volume", pra não repetir a mecânica da Peça 6 (Dia 14) seis dias antes. Vale a Soane confirmar se esse tipo de situação é plausível dentro do que ela vive, já que é variação, não caso documentado.</div></div>
       <div class="pend-item"><span class="pend-num">08</span><div><strong>Peça 1 (Dia 6)</strong> — falta confirmar qual serviço real ela topa usar de exemplo no bastidor ao vivo (pendência herdada do documento anterior).</div></div>
       <div class="pend-item"><span class="pend-num">09</span><div><strong>Peça 6 (Dia 14) e a variação do Dia 20</strong> — falta autorização do mentorado, mesmo anonimizado, pras duas.</div></div>
-      <div class="pend-item"><span class="pend-num">10</span><div><strong>Automação do ManyChat pra "MAPA" ainda não construída</strong>, e não está no escopo de nenhum agente do time hoje — precisa de um dono. Também falta confirmar se o gatilho é por DM ou por comentário no post (muda a frase de algumas chamadas).</div></div>
-      <div class="pend-item"><span class="pend-num">11</span><div><strong>Ritmo de fala dos reels</strong> — os tempos de cada roteiro foram estimados por contagem de palavras; ideal ler em voz alta antes da gravação definitiva.</div></div>
-      <div class="pend-item"><span class="pend-num">12</span><div><strong>5 peças de reação (Dias 09, 10, 13, 16, 18) dependem de print/DM/comentário real, anonimizado e autorizado por quem escreveu.</strong> Nenhuma pode ser fabricada do zero — contradiria o veto dela a "personagem de rede social" artificial (curadoria pergunta 21). Vale a Soane (ou quem administra a caixa de DM/comentários) separar com antecedência 2-3 exemplos reais de cada tipo de pergunta recorrente (confusão de margem, pró-labore x lucro, faturar mais x sobrar menos, comparação por preço, crença "vender é antiético"), senão essas 5 peças ficam travadas esperando material real.</div></div>
-      <div class="pend-item"><span class="pend-num">13</span><div><strong>Frases autobiográficas novas</strong> nas aberturas dos Dias 07, 11, 22 e 24 generalizam erros já documentados na curadoria conceitual, mas não são citações literais da Soane — vale ela confirmar se reconhece essas situações como próprias antes de gravar.</div></div>
+      <div class="pend-item"><span class="pend-num">10</span><div><strong>Automação do ManyChat pra "MAPA" ainda não construída</strong>, e ainda não tem dono. Também falta confirmar se o gatilho é por DM ou por comentário no post (muda a frase de algumas chamadas).</div></div>
+      <div class="pend-item"><span class="pend-num">11</span><div><strong>Ritmo de fala dos reels</strong> — os tempos foram reestimados nas rodadas de 29/08: cena de abertura e cálculo completo na segunda, gancho de impacto na terceira, e a quarta somou frase de eco e passo de conexão em parte das peças. A maioria dos reels agora fica entre 45 e 80 segundos; o Dia 20 vai a 100s e o Dia 06 é o mais longo da série, de 95 a 110s, porque percorre as seis etapas do Mapa TEJ inteiras e nenhuma pode sair. Dias 29 e 30 seguem curtos, são logística de véspera e de dia de evento. Estimativa por contagem de palavras; ideal ler em voz alta antes da gravação definitiva, principalmente os três mais longos.</div></div>
+      <div class="pend-item"><span class="pend-num">12</span><div><strong>Peças de reação (Dias 09, 10, 13, 16, 18) — material do topo: nada de print real que dependa de autorização.</strong> Dias 09, 10, 13 e 18 usam caixinha de perguntas criada pela equipe (arte no template visual dela, pergunta escrita por nós a partir das dúvidas documentadas na curadoria) — falta só produzir as 4 artes. O Dia 16 usa notícia real (dado oficial da OAB: 1 advogado a cada 164 habitantes) — capturar o print da matéria com fonte visível e conferir se existe dado mais recente antes de gravar. A caixinha não atribui fala a pessoa identificável, então não conflita com o veto a persona fabricada; as perguntas seguem espelhando dúvidas reais documentadas, nunca espantalho.</div></div>
+      <div class="pend-item"><span class="pend-num">13</span><div><strong>Frases autobiográficas novas</strong> nas aberturas em cena da revisão de 29/08 (Dias 01, 05, 07, 08, 11, 12, 15, 22 e 24) generalizam erros já documentados na curadoria conceitual (precificar pelo trabalho, decidir por intuição, centralizar, ceder em negociação), mas não são citações literais da Soane — vale ela confirmar se reconhece essas cenas como próprias antes de gravar. Nos Dias 14 e 20, os números dos casos de mentoria são declarados como "trocados pra preservar o caso" dentro da própria peça — confirmar com ela se as proporções fazem sentido com os casos reais. A terceira rodada de 29/08 (histórias em conversa) somou novas atribuições que também precisam do aval dela: Dia 02 (pedido urgente de referência de preço vindo de "uma advogada que eu acompanho"), Dia 04 (a corrida com preço dobrado contada como vivida por ela), Dia 09 (a conta de margem como "a que eu mais corrijo dentro da mentoria"), Dia 15 (o "achei caro" que já a fez baixar preço no susto), Dia 16 (leitura semanal de propostas de mentorados), Dia 17 (o ciclo do preço baixo descrito por uma mentorada) Dia 19 (a cena das vitrines de novembro observada por ela) e Dia 18 ("já perdi a conta de quantas vezes ouvi isso de advogado bom", que substituiu a referência a um comentário curtido em grupo). Nenhuma contradiz a curadoria (erros que ela mesma nomeia, dúvidas recorrentes que recebe, casos de mentoria), mas nenhuma é citação literal — confirmar antes de gravar. A quarta rodada (conversão dos Dias 22 e 24 pra Impacto) criou duas cenas novas que também precisam do aval dela, e são as mais específicas de todas: no <strong>Dia 22</strong>, a ligação de fim de noite com "preciso de você, deu problema", o cliente que agradece muito e volta semanas depois com outro problema já feito, e a percepção de que ela era acionada, não consultada; no <strong>Dia 24</strong>, a frase "se eu sumisse por uma semana, ele parava inteiro" e a conta de quanto do escritório continuaria funcionando se ela ficasse trinta dias fora. As duas generalizam pontos que a própria curadoria documenta (chegar depois do estrago virou a virada dela pra conselheira; centralizar demais é um dos erros que ela nomeia), mas o detalhe da cena é escrito por nós. Se ela não reconhecer alguma, dá pra trocar o detalhe sem mexer na estrutura da peça.</div></div>
     </div>
   </div>
 
@@ -889,10 +1026,13 @@
     Fontes: <code>conteudo/30-assuntos.html</code> (metodologia e matéria-prima dos assuntos novos),
     <code>campanha/estrategia-campanha.html</code> (cronograma real da campanha),
     <code>oferta/README.md</code> e <code>posicionamento/curadoria-conceitual-respostas.md</code> (vocabulário,
-    persona, objeções reais). Arquitetura de 30 dias: Mariana Duarte. Calendário e formato: Camila Nogueira.
-    Roteiro e legenda: Beatriz Salgado. 27/08/2026, revisado no mesmo dia (dor/contexto nas aberturas + 5
-    peças em formato de reação, corrigido de uma primeira tentativa de tela dividida com duas tomadas da
-    própria Soane, a pedido do Daniel). Substitui a versão de 8 peças (21/08/2026). Nenhum número real do
+    persona, objeções reais). Studio 92e, 27/08/2026, revisado em 29/08/2026.
+</em> (Bárbara Torres), estudado em <code>estudos/temas-e-roteiros-barbara-torres/</code>
+    (resumo do método e aplicação prática). Dessa rodada saíram a etiqueta de pilar em cada peça pela mesa de três pernas,
+    a conversão dos Dias 22 e 24 de Opinião pra Impacto (que corrige a ausência total de peças de alcance entre os Dias 14
+    e 30), as frases de eco no fechamento, o passo Conexão/Profissão nos reels que pulavam do conteúdo direto pro CTA, e o
+    Teste do Corte 30% aplicado só sobre redundância, preservando cena de abertura, cálculo completo e gancho.
+    Substitui a versão de 8 peças (21/08/2026). Nenhum número real do
     escritório da Soane aparece em nenhuma peça.
   </footer>
 
